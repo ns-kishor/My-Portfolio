@@ -111,7 +111,7 @@ Ultimately, Joba's Closet was envisioned as more than a product catalog. It is a
       { label: 'Mobile conversion', value: '+44%' },
       { label: 'Average order value', value: '+28%' },
       { label: 'Mobile LCP', value: '0.9s' },
-      { label: 'Project length', value: '4 wks' },
+      { label: 'Project length', value: '12 wks' },
     ],
     quote: {
       text: 'Kishor transformed our boutique from a simple shop into an enchanting digital brand. Our customers constantly praise how smooth and enjoyable shopping feels.',
