@@ -33,21 +33,25 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'artnest-johas-closet',
-    title: 'Artnest — Joha’s Closet',
-    category: 'E-Commerce · UI/UX & Web Development',
-    year: '2025',
-    thumbnail: '/projects/Artnest.jpg',
+    slug: 'jobas-closet',
+    title: 'Joba’s Closet',
+    category: 'E-Commerce · Cosmetic and lifestyle',
+    year: '2026',
+    thumbnail: '/projects/JobasCloset.jpg',
     span: 'wide',
     tagline:
       'An intimate, elegant e-commerce experience crafted for a modern lifestyle and beauty boutique.',
     summary:
-      'Joha’s Closet (under Artnest Studio) needed an aesthetically refined digital storefront for their curated beauty and daily lifestyle collection. The brand needed an online presence that mirrored the warm, tactile intimacy of an atelier while maintaining lightning-fast shopping cart performance and seamless cross-device checkout. I designed and developed the entire user journey — from visual branding and responsive layouts to headless e-commerce integration, increasing conversion rates by 44% and mobile order completions by 52%.',
-    client: 'Joha’s Closet / Artnest',
+      `Joba's Closet is a women's beauty, fashion, and lifestyle e-commerce concept designed to make affordable shopping feel elegant, enjoyable, and effortless.
+
+The store offers a variety of products, including cosmetics, artificial jewelry, press-on nails, fashion accessories, and everyday essentials. The goal was to create a visually appealing digital shopping experience that reflects the brand's feminine identity while making product discovery and purchasing simple for customers.
+
+My focus was to develop a clean, modern, and responsive interface that combines an elegant boutique aesthetic with practical e-commerce functionality.`,
+    client: 'Joba’s Closet',
     role: 'Lead Product Designer & Frontend Architect',
-    duration: '12 weeks',
-    timeline: 'Jan 2025 — Apr 2025',
-    team: '1 designer & developer (me), 1 brand strategist, 1 content specialist',
+    duration: '4 weeks',
+    timeline: 'Sept 2026 — Oct 2026',
+    team: '1 designer & developer (EGI), 1 brand strategist, 1 content specialist',
     tools: [
       'Figma',
       'Next.js',
@@ -59,28 +63,67 @@ export const PROJECTS: Project[] = [
       'Google Analytics 4',
     ],
     problem:
-      'Joha’s Closet was experiencing high social media engagement but bleeding revenue at checkout: over 74% of mobile visitors dropped off before adding products to cart. Their existing store suffered from inconsistent typography, poor mobile viewports, slow image loading on cellular connections (over 5.8s LCP), and an overwhelming navigation structure that buried product categories. Customers felt the store lacked credibility, leading to cart abandonment.',
+      `Affordable beauty and fashion products are often presented through cluttered interfaces that make browsing feel overwhelming. For a brand like Joba's Closet, the challenge was to create a distinctive shopping experience that communicates its identity before customers even begin exploring the products.
+
+The key design challenges were:
+
+• Establishing Brand Identity: Creating a recognizable feminine aesthetic without making the interface look childish or overly decorative.
+• Simplifying Product Discovery: Organizing multiple product categories so customers can quickly find what they need.
+• Building Customer Trust: Presenting artificial jewelry and beauty products with clear, accurate information and transparent pricing.
+• Improving Shopping Convenience: Making product selection, cart management, and checkout straightforward, especially on mobile devices.
+• Maintaining Visual Consistency: Creating a cohesive experience across product cards, category pages, product details, and other key touchpoints.`,
     approach:
-      'I conducted an exhaustive customer journey audit and heat-mapping analysis to identify mobile bottlenecks. I established an ultra-clean, warm-minimalist visual design system inspired by high-fashion editorial layouts — featuring soft neutral tones, elegant typography, and generous negative space that elevates product photography. I built a responsive component architecture in Next.js and Tailwind CSS with sub-second page transitions, dynamic micro-interactions, an instant slide-out cart drawer, and frictionless one-click checkout. Real-time inventory status, honest customer reviews, and clear shipping badges were placed strategically to build buyer trust.',
+      `I approached the project by combining a feminine visual identity with a minimal, user-centered shopping experience.
+
+A Refined Feminine Design System:
+I selected a soft, sophisticated palette built around blush pink, warm ivory, cream, and charcoal. Elegant heading typography paired with a clean sans-serif body font creates a balance between boutique aesthetics and everyday usability.
+
+Clear Information Architecture:
+I structured the shopping experience around intuitive categories such as Beauty, Jewelry, Nails, Accessories, and Lifestyle. This helps customers navigate the store naturally and discover relevant products with minimal effort.
+
+Product-Focused Interface:
+I designed clean product cards with consistent imagery, clear pricing, discount indicators, wishlist controls, and prominent shopping actions. The intention was to keep the products at the center of attention while reducing unnecessary visual distractions.
+
+Simplified Shopping Journey:
+The proposed user journey follows a straightforward flow:
+Homepage → Category → Product Details → Cart → Checkout.
+Features such as product search, category filters, quantity selection, guest checkout, and clear order summaries are intended to reduce friction throughout the purchasing process.
+
+Mobile-First Experience:
+The interface was planned to adapt seamlessly across mobile, tablet, and desktop screens. Special attention was given to mobile navigation, product grids, touch-friendly controls, and a simplified checkout experience.
+
+Subtle Interactions:
+Rather than relying on excessive animations, I focused on purposeful micro-interactions, gentle transitions, and restrained hover effects to make the experience feel polished without compromising usability.`,
     outcome:
-      'The new storefront launched to outstanding customer feedback. Within the first 90 days, mobile conversion surged by +44%, overall average order value (AOV) increased by 28%, and page load times dropped to 0.9s on mobile 4G. Customer satisfaction ratings reached 4.9/5, and the streamlined checkout cut purchase completion time in half.',
+      `The result is a proposed e-commerce experience that positions Joba's Closet as a modern, feminine, and approachable online boutique.
+
+The design direction brings together a distinctive visual identity, organized product discovery, clear product presentation, and a streamlined shopping journey.
+
+Key intended outcomes include:
+• Stronger Brand Recognition: A consistent feminine aesthetic that communicates the store's identity from the first screen.
+• Better Product Discoverability: Clearly structured categories, search, and filtering options.
+• Improved Shopping Clarity: Readable product information, transparent pricing, and accessible purchase actions.
+• A More Convenient Mobile Experience: Responsive layouts and a simplified path to checkout.
+• A Scalable Design Foundation: A consistent interface structure that can accommodate additional products and categories as the business grows.
+
+Ultimately, Joba's Closet was envisioned as more than a product catalog. It is a digital boutique designed to make affordable beauty, fashion, and lifestyle shopping feel personal, visually engaging, and effortless.`,
     metrics: [
       { label: 'Mobile conversion', value: '+44%' },
       { label: 'Average order value', value: '+28%' },
       { label: 'Mobile LCP', value: '0.9s' },
-      { label: 'Project length', value: '12 wks' },
+      { label: 'Project length', value: '4 wks' },
     ],
     quote: {
       text: 'Kishor transformed our boutique from a simple shop into an enchanting digital brand. Our customers constantly praise how smooth and enjoyable shopping feels.',
-      author: 'Joha N.',
-      title: 'Founder & Creative Director, Joha’s Closet',
+      author: 'Joba Sen.',
+      title: 'Founder & Creative Director, Joba’s Closet',
     },
   },
   {
     slug: 'burger-landing-page',
     title: 'Old School Cheese Burger',
     category: 'Food & Beverage UI/UX · Landing Page',
-    year: '2025',
+    year: '2026',
     thumbnail: '/projects/Barger-landing-page.jpeg',
     span: 'wide',
     tagline:
@@ -89,8 +132,8 @@ export const PROJECTS: Project[] = [
       'Burger Crave needed a high-impact promotional landing page and digital ordering system for their flagship gourmet burger launch. I crafted a bold, sensory-rich web experience emphasizing appetizing product visuals, mouth-watering micro-interactions, and a frictionless 2-step ordering flow. The design boosted direct online order conversion by 62% and doubled repeat online orders within the first month.',
     client: 'Burger Crave Co.',
     role: 'UI/UX Designer & Frontend Developer',
-    duration: '6 weeks',
-    timeline: 'May 2025 — Jun 2025',
+    duration: '1 weeks',
+    timeline: '05 Feb 2026 — 13 Feb 2026',
     team: '1 designer & developer (me), 1 food stylist & photographer, 1 marketing lead',
     tools: [
       'Figma',
@@ -132,8 +175,8 @@ export const PROJECTS: Project[] = [
       'Fresh Grocery is an organic produce and pantry delivery platform designed to make healthy, sustainable eating effortless. I architected the complete digital product experience — from categorized product discovery and smart dietary filtering to automated recurring delivery subscriptions. The redesigned marketplace achieved a 58% increase in weekly active shoppers and reduced average cart building time by 35%.',
     client: 'Fresh Grocery Network',
     role: 'Lead Product Designer & Full-Stack Developer',
-    duration: '10 weeks',
-    timeline: 'Jan 2026 — Mar 2026',
+    duration: '2 Months',
+    timeline: 'Mar 2026 — May 2026',
     team: '1 lead designer (me), 2 full-stack engineers, 1 supply chain manager',
     tools: [
       'Figma',

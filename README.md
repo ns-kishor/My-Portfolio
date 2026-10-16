@@ -10,7 +10,7 @@ Featuring custom frame-by-frame canvas scroll animations, sleek dark-mode aesthe
 
 - **Cinematic Canvas Scroll**: Frame-by-frame hardware-accelerated scroll animations.
 - **Interactive Project Showcase**:
-  - **Artnest — Joha’s Closet**: E-commerce UI/UX, lifestyle boutique platform, responsive design & headless storefront.
+  - **Joba’s Closet**: Women’s beauty, fashion & lifestyle boutique e-commerce platform.
   - **Burger Crave — Old School Burger**: Sensory-driven quick-service restaurant landing page with interactive ordering flows.
   - **Fresh Grocery — Organic Mart**: Modern farm-to-table digital supermarket with category discovery and smart restock UX.
 - **Deep-Dive Case Studies**: Comprehensive modal case studies detailing problem statements, UX discovery, architecture, metrics, and client feedback.
