@@ -95,8 +95,10 @@ export function Footer() {
  */
 function LocalTime() {
   const [time, setTime] = useState<string>('--:--:--')
+  const [mounted, setMounted] = useState(false)
 
   useEffect(() => {
+    setMounted(true)
     const fmt = () =>
       new Date().toLocaleTimeString('en-US', {
         hour12: false,
@@ -104,15 +106,21 @@ function LocalTime() {
         minute: '2-digit',
         second: '2-digit',
       })
-    // Initial sync — interval picks up from here.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setTime(fmt())
     const id = setInterval(() => setTime(fmt()), 1000)
     return () => clearInterval(id)
   }, [])
 
+  if (!mounted) {
+    return (
+      <span className="tabular-nums">
+        --:--:--
+      </span>
+    )
+  }
+
   return (
-    <span suppressHydrationWarning className="tabular-nums">
+    <span className="tabular-nums">
       {time}
     </span>
   )
