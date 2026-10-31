@@ -35,20 +35,25 @@ export function Header() {
         {/* Logo */}
         <a
           href="#top"
-          className="flex items-center gap-2.5 group"
+          className="flex items-center gap-3 group"
           aria-label="Kishor Biswas — home"
         >
           <Image
             src="/kishor-biswas-logo.png"
             alt="Kishor Biswas logo"
-            width={36}
-            height={36}
+            width={38}
+            height={38}
             priority
             className="h-9 w-9 md:h-10 md:w-10 rounded-full object-cover ring-1 ring-white/15 group-hover:ring-white/40 transition-all duration-300"
           />
-          <span className="hidden sm:inline text-[10px] tracking-label-sm uppercase text-white/40 pl-0.5">
-            Kishor Biswas
-          </span>
+          <div className="flex flex-col">
+            <span className="text-[12px] font-medium tracking-tight text-white group-hover:text-white transition-colors">
+              Kishor Biswas
+            </span>
+            <span className="text-[10px] tracking-label uppercase text-white/40 hidden sm:block">
+              UI/UX &amp; Frontend
+            </span>
+          </div>
         </a>
 
         {/* Desktop nav */}

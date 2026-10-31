@@ -113,34 +113,34 @@ function ProjectCard({
         </div>
 
         {/* "View case study" hint that appears on hover */}
-        <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-white text-black text-[10px] tracking-label-sm uppercase font-semibold opacity-0 -translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+        <div className="absolute top-4 right-4 px-3 py-1 rounded-full bg-white text-black text-[10px] tracking-label-sm uppercase font-semibold opacity-90 sm:opacity-0 sm:-translate-y-1 sm:group-hover:opacity-100 sm:group-hover:translate-y-0 transition-all duration-300 shadow-md">
           Case Study
         </div>
 
-        {/* Tagline overlay (visible on hover, for the wide cards) */}
-        <div className="absolute bottom-4 left-4 right-16 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
-          <p className="font-serif text-base md:text-lg italic text-white/80 leading-snug line-clamp-2">
+        {/* Tagline overlay (visible on hover on desktop, always visible subtly or on tap) */}
+        <div className="hidden sm:block absolute bottom-4 left-4 right-16 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500">
+          <p className="font-serif text-sm md:text-base lg:text-lg italic text-white/90 leading-snug line-clamp-2 drop-shadow-md">
             {project.tagline}
           </p>
         </div>
 
         {/* Circular arrow */}
-        <div className="absolute bottom-4 right-4 w-11 h-11 rounded-full bg-white text-black flex items-center justify-center transition-transform duration-500 group-hover:rotate-45">
-          <ArrowUpRight size={16} />
+        <div className="absolute bottom-4 right-4 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white text-black flex items-center justify-center transition-transform duration-500 group-hover:rotate-45 shadow-lg">
+          <ArrowUpRight size={15} />
         </div>
       </div>
 
       {/* Caption */}
-      <div className="flex items-end justify-between p-6 md:p-7">
-        <div>
-          <div className="text-[10px] tracking-label-sm uppercase text-white/50 mb-2">
+      <div className="flex items-end justify-between p-5 sm:p-6 md:p-7">
+        <div className="min-w-0 pr-2">
+          <div className="text-[10px] sm:text-[11px] tracking-label-sm uppercase text-white/50 mb-1.5 truncate">
             {project.category}
           </div>
-          <h3 className="font-serif text-2xl md:text-3xl font-medium tracking-display text-white">
+          <h3 className="font-serif text-xl sm:text-2xl md:text-3xl font-medium tracking-display text-white">
             {project.title}
           </h3>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <span className="hidden md:inline text-[10px] tracking-label-sm uppercase text-white/40">
             Read more
           </span>

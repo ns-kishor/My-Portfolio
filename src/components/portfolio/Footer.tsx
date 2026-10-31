@@ -5,10 +5,10 @@ import Image from 'next/image'
 import { Github, Instagram, LinkedIn, Twitter } from './icons'
 
 const SOCIALS = [
-  { icon: Twitter, label: 'Twitter', href: 'x.com/Kishor_Biswas19?s=20' },
+  { icon: Twitter, label: 'Twitter', href: 'https://x.com/Kishor_Biswas19?s=20' },
   { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/kishor_biswas19?igsh=MW9wbDk3ajJubWYzZw==' },
   { icon: Github, label: 'Github', href: 'https://github.com/ns-kishor' },
-  { icon: LinkedIn, label: 'LinkedIn', href: 'http://www.linkedin.com/in/kishor-biswas-19504b281' },
+  { icon: LinkedIn, label: 'LinkedIn', href: 'https://www.linkedin.com/in/kishor-biswas-19504b281' },
 ]
 
 export function Footer() {
@@ -51,6 +51,8 @@ export function Footer() {
                 <a
                   key={s.label}
                   href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={s.label}
                   className="w-9 h-9 rounded-full border border-white/15 flex items-center justify-center text-white/60 hover:text-black hover:bg-white hover:border-white transition-all duration-300"
                 >
@@ -63,8 +65,16 @@ export function Footer() {
 
         {/* Bottom strip — colophon */}
         <div className="mt-8 pt-6 border-t border-white/[0.04] flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
-          <div className="text-[10px] tracking-label-sm uppercase text-white/30">
-            Designed &amp; Built with care · ETARNITY GLOBAL INNOVATION
+          <div className="text-[11px] tracking-label-sm uppercase text-white/40">
+            Designed &amp; Built with care ·{' '}
+            <a
+              href="https://etarnity.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white/80 hover:text-white font-medium underline underline-offset-4 decoration-white/30 hover:decoration-white transition-colors"
+            >
+              ETARNITY GLOBAL INNOVATION
+            </a>
           </div>
           <a
             href="#top"

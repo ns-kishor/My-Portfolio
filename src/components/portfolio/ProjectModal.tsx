@@ -114,28 +114,28 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
 
           {/* Summary */}
           <Section title="Overview">
-            <p className="text-white/75 text-[15px] md:text-base leading-relaxed">
+            <p className="text-white/80 text-[15px] md:text-base leading-relaxed whitespace-pre-line">
               {project.summary}
             </p>
           </Section>
 
           {/* Problem */}
           <Section title="The Problem">
-            <p className="text-white/70 text-[14px] md:text-[15px] leading-relaxed">
+            <p className="text-white/75 text-[14px] md:text-[15px] leading-relaxed whitespace-pre-line">
               {project.problem}
             </p>
           </Section>
 
           {/* Approach */}
           <Section title="The Approach">
-            <p className="text-white/70 text-[14px] md:text-[15px] leading-relaxed">
+            <p className="text-white/75 text-[14px] md:text-[15px] leading-relaxed whitespace-pre-line">
               {project.approach}
             </p>
           </Section>
 
           {/* Outcome */}
           <Section title="The Outcome">
-            <p className="text-white/70 text-[14px] md:text-[15px] leading-relaxed">
+            <p className="text-white/75 text-[14px] md:text-[15px] leading-relaxed whitespace-pre-line">
               {project.outcome}
             </p>
           </Section>

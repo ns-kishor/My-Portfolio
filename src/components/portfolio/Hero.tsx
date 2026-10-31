@@ -25,41 +25,37 @@ export function Hero() {
 
             {/* Headline */}
             <Reveal delay={80}>
-              <h1 className="font-serif text-white tracking-display leading-[0.92]">
-                <span className="block text-[clamp(3rem,11vw,9.5rem)] font-light italic">
-                  UI/UX
+              <h1 className="font-serif text-white tracking-display leading-[0.95]">
+                <span className="block text-[clamp(2.5rem,8vw,7rem)] font-light italic">
+                  UI/UX Designer
                 </span>
-                <span className="block text-[clamp(3rem,11vw,9.5rem)] font-semibold">
-                  Designer<span className="text-white/30">.</span>
+                <span className="block text-[clamp(2.1rem,6.8vw,6rem)] font-semibold text-white/90">
+                  &amp; Frontend Dev<span className="text-white/30">.</span>
                 </span>
               </h1>
             </Reveal>
 
             {/* Sub + CTAs */}
             <Reveal delay={180}>
-              <div className="mt-10 md:mt-12 max-w-xl">
-                <p className="text-white/65 text-[15px] md:text-base leading-relaxed">
-                  I&apos;m{' '}
-                  <span className="text-white">Kishor Biswas</span> — an
-                  independent designer crafting refined interfaces, brand
-                  systems, and interactive moments for ambitious teams across
-                  fashion, finance, and culture.
+              <div className="mt-8 md:mt-10 max-w-xl">
+                <p className="text-white/70 text-[15px] md:text-base leading-relaxed">
+                  I&apos;m <span className="text-white font-medium">Kishor Biswas</span> — a multidisciplinary Product Designer &amp; Frontend Developer crafting clean, modern interfaces, design systems, and responsive web experiences using <span className="text-white/90">React, Next.js, and Tailwind CSS</span>.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3">
                   <a
                     href="#work"
-                    className="inline-flex items-center gap-2 bg-white text-black text-[11px] font-semibold tracking-label-sm uppercase pl-6 pr-5 py-3.5 rounded-full hover:gap-3 transition-all duration-300"
+                    className="inline-flex items-center gap-2 bg-white text-black text-[11px] font-semibold tracking-label-sm uppercase pl-6 pr-5 py-3.5 rounded-full hover:bg-white/90 hover:gap-3 transition-all duration-300 shadow-[0_0_25px_rgba(255,255,255,0.15)]"
                   >
                     View My Work
                     <ArrowUpRight size={14} />
                   </a>
                   <a
                     href="#achievements"
-                    className="inline-flex items-center gap-2 text-white/70 hover:text-white text-[11px] font-medium tracking-label-sm uppercase pl-5 pr-5 py-3.5 rounded-full border border-white/15 hover:border-white/40 transition-all duration-300"
+                    className="inline-flex items-center gap-2 text-white/80 hover:text-white text-[11px] font-medium tracking-label-sm uppercase pl-5 pr-5 py-3.5 rounded-full border border-white/15 hover:border-white/40 hover:bg-white/[0.04] transition-all duration-300"
                   >
-                    Download Résumé
-                    <Download size={14} />
+                    Certifications &amp; Awards
+                    <ArrowUpRight size={14} />
                   </a>
                 </div>
               </div>
@@ -73,14 +69,14 @@ export function Hero() {
           </div>
 
           {/* Right — meta panel */}
-          <div className="lg:col-span-5 lg:pl-8">
+          <div className="lg:col-span-5 lg:pl-8 mt-6 lg:mt-0">
             <Reveal delay={260}>
               <div className="relative">
                 {/* Decorative arc */}
                 <svg
                   aria-hidden
                   viewBox="0 0 400 400"
-                  className="absolute -top-12 -right-8 w-[420px] h-[420px] text-white/[0.12] animate-slow-spin pointer-events-none"
+                  className="hidden sm:block absolute -top-12 -right-8 w-[320px] sm:w-[400px] h-[320px] sm:h-[400px] text-white/[0.08] animate-slow-spin pointer-events-none"
                 >
                   <circle
                     cx="200"
@@ -111,27 +107,27 @@ export function Hero() {
                 </svg>
 
                 {/* Availability badge */}
-                <div className="relative flex flex-col items-end text-right">
+                <div className="relative flex flex-col items-start lg:items-end text-left lg:text-right p-6 sm:p-0 rounded-2xl sm:rounded-none bg-white/[0.02] sm:bg-transparent border sm:border-0 border-white/[0.06]">
                   <div className="text-[10px] tracking-label uppercase text-white/40">
-                    Currently
+                    Currently Available
                   </div>
-                  <div className="font-serif text-5xl md:text-6xl font-semibold tracking-display mt-2 leading-none">
+                  <div className="font-serif text-4xl sm:text-5xl md:text-6xl font-medium tracking-display mt-2 leading-none text-white">
                     Freelance
                   </div>
-                  <div className="text-[10px] tracking-label uppercase text-white/40 mt-3">
-                    Available for projects · 2026
+                  <div className="text-[11px] tracking-label-sm uppercase text-white/50 mt-2.5">
+                    Open for Design &amp; Frontend Roles · 2026
                   </div>
 
-                  <div className="mt-10 w-full max-w-sm border-t border-white/10 pt-6 flex items-start justify-end gap-3">
-                    <div className="text-right">
+                  <div className="mt-8 sm:mt-10 w-full max-w-sm border-t border-white/10 pt-5 flex items-start justify-between lg:justify-end gap-3">
+                    <div className="text-left lg:text-right">
                       <div className="text-[10px] tracking-label uppercase text-white/40 mb-1">
                         Now Booking
                       </div>
-                      <div className="text-sm text-white/80 leading-snug">
-                        Q1 — Brand &amp;<br />Web Commissions
+                      <div className="text-sm text-white/85 leading-snug">
+                        UI/UX &amp; Full Frontend<br />Web Commissions
                       </div>
                     </div>
-                    <span className="relative flex h-2.5 w-2.5 mt-1.5">
+                    <span className="relative flex h-2.5 w-2.5 mt-1.5 shrink-0">
                       <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400/70" />
                       <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400" />
                     </span>

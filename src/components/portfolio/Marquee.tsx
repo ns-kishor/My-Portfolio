@@ -2,15 +2,14 @@
 
 const ITEMS = [
   'UI / UX Design',
+  'Frontend Development',
+  'React & Next.js',
+  'Tailwind CSS',
   'Brand Systems',
-  'Art Direction',
-  'Motion',
-  'Webflow',
-  'Design Engineering',
+  'Micro-Interactions',
+  'Responsive Architecture',
   'Prototyping',
-  'Editorial',
-  'Identity',
-  'Interactive',
+  'Design Engineering',
 ]
 
 /**

@@ -15,52 +15,51 @@ const CAPABILITIES = [
   {
     icon: Monitor,
     title: 'UI / UX Design',
+    category: 'Product Design',
     description:
-      'End-to-end interface design for web and mobile — from information architecture and wireframes to high-fidelity flows and design systems that scale with your team.',
+      'End-to-end interface design for web & mobile — from information architecture, wireframing, and user journeys to pixel-perfect design systems.',
+  },
+  {
+    icon: Code,
+    title: 'Frontend Development',
+    category: 'Engineering',
+    description:
+      'Building responsive, accessible, and high-performance user interfaces using modern HTML5, CSS3, JavaScript (ES6+), and React / Next.js.',
+  },
+  {
+    icon: Layers,
+    title: 'Tailwind CSS & Styling',
+    category: 'Styling & Architecture',
+    description:
+      'Crafting scalable, clean, and maintainable responsive layouts with Tailwind CSS, custom design tokens, and consistent mobile-first styling.',
+  },
+  {
+    icon: Cursor,
+    title: 'Interaction & Motion',
+    category: 'Animation & Feel',
+    description:
+      'Micro-interactions, smooth state transitions, and kinetic physics with Framer Motion that bring digital products to life seamlessly.',
   },
   {
     icon: PenNib,
     title: 'Brand Identity',
+    category: 'Visual Systems',
     description:
-      'Visual systems that feel inevitable. Logos, typography, color, motion principles, and the brand guidelines that keep everything coherent across every touchpoint.',
-  },
-  {
-    icon: Cursor,
-    title: 'Interaction Design',
-    description:
-      'Micro-interactions, transitions, and motion that make products feel alive. Prototyped in Framer or code so you feel the result before it ships.',
-  },
-  {
-    icon: Layers,
-    title: 'Design Systems',
-    description:
-      'Component libraries, tokens, and documentation that let designers and engineers move fast without breaking the visual contract.',
+      'Memorable visual identities: typography, color palettes, logomarks, art direction, and guidelines that keep products cohesive across all platforms.',
   },
   {
     icon: Cube,
-    title: 'Prototyping',
+    title: 'Design Systems & Prototyping',
+    category: 'Design Systems',
     description:
-      'High-fidelity, interactive prototypes that resolve the messy edge cases static screens hide — perfect for user testing or investor demos.',
-  },
-  {
-    icon: Code,
-    title: 'Design Engineering',
-    description:
-      'Production-ready React + Tailwind handoff. I bridge the gap between design and engineering so the shipped product matches the comp pixel-for-pixel.',
+      'Atomic component libraries, interactive high-fidelity prototypes in Figma and code that bridge the gap from concept to shipped product.',
   },
 ]
 
-const TOOLS = [
-  'Figma',
-  'Framer',
-  'Adobe Photoshop',
-  'Adobe Illustrator',
-  'Adobe XD',
-  'Blender',
-  'Webflow',
-  'Cinema 4D',
-  'Notion',
-  'Linear',
+const TECH_STACK = [
+  { category: 'Frontend Development', items: ['React', 'Next.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'HTML5', 'CSS3', 'TypeScript'] },
+  { category: 'Design & Prototyping', items: ['Figma', 'Framer', 'Adobe Photoshop', 'Adobe Illustrator', 'Adobe XD', 'Design Systems'] },
+  { category: 'Tools & Workflow', items: ['Git & GitHub', 'VS Code', 'Vercel', 'Linear', 'Notion', 'Responsive Web Design'] },
 ]
 
 const CERTS = [
@@ -118,21 +117,28 @@ export function Capabilities() {
               </div>
             </Reveal>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/[0.06] rounded-2xl overflow-hidden">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-px bg-white/[0.08] rounded-2xl overflow-hidden border border-white/[0.08]">
               {CAPABILITIES.map((cap, i) => {
                 const Icon = cap.icon
                 return (
                   <Reveal key={cap.title} delay={(i % 2) * 80}>
-                    <div className="bg-black/40 backdrop-blur-md p-6 md:p-7 h-full group hover:bg-black/20 transition-colors duration-500">
-                      <div className="w-10 h-10 rounded-lg border border-white/15 flex items-center justify-center text-white/70 group-hover:text-white group-hover:border-white/40 transition-colors mb-5">
-                        <Icon size={18} />
+                    <div className="bg-black/50 backdrop-blur-md p-6 sm:p-7 md:p-8 h-full flex flex-col justify-between group hover:bg-white/[0.03] transition-colors duration-500">
+                      <div>
+                        <div className="flex items-center justify-between mb-5">
+                          <div className="w-10 h-10 rounded-xl border border-white/15 bg-white/[0.03] flex items-center justify-center text-white/80 group-hover:text-white group-hover:border-white/40 group-hover:bg-white/[0.08] transition-all">
+                            <Icon size={18} />
+                          </div>
+                          <span className="text-[10px] tracking-label uppercase text-white/40 bg-white/[0.04] px-2.5 py-1 rounded-full border border-white/[0.06]">
+                            {cap.category}
+                          </span>
+                        </div>
+                        <h4 className="text-[14px] md:text-[15px] font-medium tracking-tight text-white mb-2.5">
+                          {cap.title}
+                        </h4>
+                        <p className="text-[13px] leading-relaxed text-white/60">
+                          {cap.description}
+                        </p>
                       </div>
-                      <h4 className="text-[12px] tracking-label-sm uppercase font-semibold text-white mb-3">
-                        {cap.title}
-                      </h4>
-                      <p className="text-[13px] leading-relaxed text-white/55">
-                        {cap.description}
-                      </p>
                     </div>
                   </Reveal>
                 )
@@ -141,32 +147,43 @@ export function Capabilities() {
           </div>
 
           {/* Right — tools + certs */}
-          <div className="lg:col-span-5 lg:pl-8">
+          <div className="lg:col-span-5 lg:pl-4">
             <Reveal delay={120}>
-              <div className="bg-black/40 backdrop-blur-md border border-white/[0.08] rounded-2xl p-7 md:p-8">
-                {/* Tools */}
-                <div className="flex items-center gap-2 mb-6">
-                  <Sparkle size={14} className="text-white/50" />
-                  <h3 className="text-[11px] tracking-label uppercase text-white/50">
-                    Tools &amp; Technologies
-                  </h3>
-                </div>
+              <div className="bg-black/50 backdrop-blur-md border border-white/[0.08] rounded-2xl p-6 sm:p-8 space-y-8">
+                {/* Tech & Tools */}
+                <div>
+                  <div className="flex items-center gap-2 mb-6">
+                    <Sparkle size={14} className="text-white/50" />
+                    <h3 className="text-[11px] tracking-label uppercase text-white/50">
+                      Tech Stack &amp; Tools
+                    </h3>
+                  </div>
 
-                <div className="grid grid-cols-2 gap-x-4 gap-y-3 mb-10">
-                  {TOOLS.map((tool) => (
-                    <div
-                      key={tool}
-                      className="flex items-center gap-2 text-[13px] text-white/75 group cursor-default"
-                    >
-                      <span className="w-1 h-1 rounded-full bg-white/30 group-hover:bg-white transition-colors" />
-                      {tool}
-                    </div>
-                  ))}
+                  <div className="space-y-5">
+                    {TECH_STACK.map((group) => (
+                      <div key={group.category} className="space-y-2.5">
+                        <div className="text-[11px] tracking-label-sm uppercase text-white/40 font-medium">
+                          {group.category}
+                        </div>
+                        <div className="flex flex-wrap gap-1.5">
+                          {group.items.map((item) => (
+                            <span
+                              key={item}
+                              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-[12px] text-white/80 hover:text-white hover:border-white/20 hover:bg-white/[0.08] transition-all cursor-default"
+                            >
+                              <span className="w-1 h-1 rounded-full bg-emerald-400/80" />
+                              {item}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
                 </div>
 
                 {/* Certs */}
                 <div className="border-t border-white/[0.08] pt-7">
-                  <div className="flex items-center gap-2 mb-6">
+                  <div className="flex items-center gap-2 mb-5">
                     <Sparkle size={14} className="text-white/50" />
                     <h3 className="text-[11px] tracking-label uppercase text-white/50">
                       Certifications &amp; Education
@@ -176,13 +193,13 @@ export function Capabilities() {
                     {CERTS.map((cert) => (
                       <div
                         key={cert.title}
-                        className="flex items-start justify-between gap-4 group"
+                        className="flex items-start justify-between gap-4 p-3 rounded-xl bg-white/[0.02] border border-white/[0.04] hover:border-white/[0.1] hover:bg-white/[0.04] transition-all group"
                       >
                         <div>
-                          <div className="text-[13px] text-white/85 group-hover:text-white transition-colors">
+                          <div className="text-[13px] font-medium text-white/90 group-hover:text-white transition-colors">
                             {cert.title}
                           </div>
-                          <div className="text-[11px] text-white/45 mt-0.5">
+                          <div className="text-[11px] text-white/50 mt-0.5">
                             {cert.org}
                           </div>
                         </div>

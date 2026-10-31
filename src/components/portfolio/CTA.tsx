@@ -4,10 +4,10 @@ import { ArrowUpRight, Globe, Mail, MapPin, Phone, Sparkle } from './icons'
 import { Reveal } from './Reveal'
 
 const CONTACT = [
-  { icon: Mail, label: 'Email', value: 'ns.kishorbiswas@gmail.com' },
-  { icon: Phone, label: 'Phone', value: '+8801402-585503' },
-  { icon: MapPin, label: 'Studio', value: 'Khulna Division, Khulna, Bangladesh' },
-  { icon: Globe, label: 'Website', value: 'laxpixel.com' },
+  { icon: Mail, label: 'Email', value: 'ns.kishorbiswas@gmail.com', href: 'mailto:ns.kishorbiswas@gmail.com' },
+  { icon: Phone, label: 'Phone', value: '+8801402-585503', href: 'tel:+8801402585503' },
+  { icon: MapPin, label: 'Studio', value: 'Khulna Division, Khulna, Bangladesh', href: 'https://maps.google.com/?q=Khulna,Bangladesh' },
+  { icon: Globe, label: 'Website', value: 'laxpixel.com', href: 'https://laxpixel.com' },
 ]
 
 export function CTA() {
@@ -44,8 +44,10 @@ export function CTA() {
             </Reveal>
             <Reveal delay={220}>
               <a
-                href="https://wa.me/+8801918572372"
-                className="mt-10 inline-flex items-center gap-2 bg-white text-black text-[11px] font-semibold tracking-label-sm uppercase pl-7 pr-6 py-4 rounded-full hover:gap-3 transition-all duration-300"
+                href="https://wa.me/8801918572372"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-10 inline-flex items-center gap-2 bg-white text-black text-[11px] font-semibold tracking-label-sm uppercase pl-7 pr-6 py-4 rounded-full hover:bg-white/90 hover:gap-3 transition-all duration-300 shadow-[0_0_30px_rgba(255,255,255,0.15)]"
               >
                 Let&apos;s Work Together
                 <ArrowUpRight size={14} />
@@ -64,26 +66,29 @@ export function CTA() {
                 <div className="space-y-5">
                   {CONTACT.map((item) => {
                     const Icon = item.icon
+                    const isExternal = item.href.startsWith('http')
                     return (
                       <a
                         key={item.label}
-                        href="#contact"
-                        className="group flex items-center gap-4 py-2"
+                        href={item.href}
+                        target={isExternal ? '_blank' : undefined}
+                        rel={isExternal ? 'noopener noreferrer' : undefined}
+                        className="group flex items-center gap-4 py-2.5 px-3 rounded-xl hover:bg-white/[0.04] transition-all"
                       >
-                        <div className="w-10 h-10 rounded-full border border-white/15 flex items-center justify-center text-white/60 group-hover:text-white group-hover:border-white/40 transition-colors">
+                        <div className="w-10 h-10 rounded-full border border-white/15 bg-white/[0.02] flex items-center justify-center text-white/60 group-hover:text-white group-hover:border-white/40 group-hover:bg-white/[0.08] transition-all shrink-0">
                           <Icon size={16} />
                         </div>
-                        <div className="flex-1">
+                        <div className="flex-1 min-w-0">
                           <div className="text-[10px] tracking-label-sm uppercase text-white/40">
                             {item.label}
                           </div>
-                          <div className="text-[14px] text-white/85 group-hover:text-white transition-colors mt-0.5">
+                          <div className="text-[13px] md:text-[14px] text-white/85 group-hover:text-white transition-colors mt-0.5 truncate">
                             {item.value}
                           </div>
                         </div>
                         <ArrowUpRight
                           size={14}
-                          className="text-white/30 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"
+                          className="text-white/30 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0"
                         />
                       </a>
                     )
