@@ -171,3 +171,22 @@ export const LinkedIn = ({ size = 16, ...rest }: IconProps) => (
     <path d="M7 10V17M7 7V7.01M11 17V13C11 11.5 12 10.5 13.5 10.5C15 10.5 16 11.5 16 13V17M11 10V17" />
   </svg>
 )
+
+export const Behance = ({ size = 16, ...rest }: IconProps) => (
+  <svg {...base(size)} {...rest}>
+    {/* Clean stroke representation of Behance 'B' and 'e' */}
+    <path d="M4 6H8.5C10.2 6 11 7 11 8.2C11 9.2 10.3 9.8 9.5 10.2C10.6 10.6 11.5 11.5 11.5 12.8C11.5 14.5 10.2 15.5 8.5 15.5H4V6Z" />
+    <path d="M4 10.8H8.8" />
+    <path d="M14 8.5H19" />
+    <path d="M14 13.5C14 11.5 15.3 10.5 17 10.5C18.8 10.5 20 11.8 20 13.5H14.5C14.6 14.8 15.5 15.5 17 15.5C18 15.5 18.8 15 19.2 14.2" />
+  </svg>
+)
+
+export const Dribbble = ({ size = 16, ...rest }: IconProps) => (
+  <svg {...base(size)} {...rest}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94" />
+    <path d="M21.75 12.84C14.83 11.88 11.45 15.65 9.5 21.06" />
+    <path d="M8.5 2.65C10.85 7.6 14.4 12.5 20.9 16.65" />
+  </svg>
+)

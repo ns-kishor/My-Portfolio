@@ -2,13 +2,14 @@
 
 import { useEffect, useState } from 'react'
 import Image from 'next/image'
-import { Github, Instagram, LinkedIn, Twitter } from './icons'
+import { Behance, Github, Instagram, LinkedIn, Twitter } from './icons'
 
 const SOCIALS = [
   { icon: Twitter, label: 'Twitter', href: 'https://x.com/Kishor_Biswas19?s=20' },
   { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/kishor_biswas19?igsh=MW9wbDk3ajJubWYzZw==' },
   { icon: Github, label: 'Github', href: 'https://github.com/ns-kishor' },
   { icon: LinkedIn, label: 'LinkedIn', href: 'https://www.linkedin.com/in/kishor-biswas-19504b281' },
+  { icon: Behance, label: 'Behance', href: 'https://www.behance.net/kishorbiswas' },
 ]
 
 export function Footer() {
