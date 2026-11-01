@@ -165,6 +165,52 @@
   ::-webkit-scrollbar-thumb:hover {
     background: rgba(255, 255, 255, 0.2);
   }
+
+  /* Rotating border light animation for capabilities tables */
+  .animated-border-box {
+    position: relative;
+    border-radius: 1rem;
+    overflow: hidden;
+    padding: 1px;
+    background: transparent;
+  }
+
+  .animated-border-box::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg 270deg,
+      rgba(255, 255, 255, 0.3) 310deg,
+      rgba(255, 255, 255, 0.85) 340deg,
+      rgba(52, 211, 153, 0.9) 355deg,
+      transparent 360deg
+    );
+    animation: rotate-border-beam 6s linear infinite;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .animated-border-box-content {
+    position: relative;
+    z-index: 1;
+    border-radius: calc(1rem - 1px);
+    height: 100%;
+    width: 100%;
+  }
+}
+
+@keyframes rotate-border-beam {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 /* Marquee animation for the rolling ticker */
