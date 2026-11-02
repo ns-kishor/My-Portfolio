@@ -9,7 +9,7 @@ const SOCIALS = [
   { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/kishor_biswas19?igsh=MW9wbDk3ajJubWYzZw==' },
   { icon: Github, label: 'Github', href: 'https://github.com/ns-kishor' },
   { icon: LinkedIn, label: 'LinkedIn', href: 'https://www.linkedin.com/in/kishor-biswas-19504b281' },
-  { icon: Behance, label: 'Behance', href: 'https://www.behance.net/kishorbiswas' },
+  { icon: Behance, label: 'Behance', href: 'https://www.behance.net/nskishorbiswas' },
 ]
 
 export function Footer() {
@@ -30,7 +30,7 @@ export function Footer() {
               Kishor Biswas
             </span>
             <span className="hidden md:inline text-[11px] text-white/30">
-              
+
             </span>
           </div>
 

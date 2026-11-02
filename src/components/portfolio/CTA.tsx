@@ -7,7 +7,7 @@ const CONTACT = [
   { icon: Mail, label: 'Email', value: 'ns.kishorbiswas@gmail.com', href: 'mailto:ns.kishorbiswas@gmail.com' },
   { icon: Phone, label: 'Phone', value: '+8801402-585503', href: 'tel:+8801402585503' },
   { icon: MapPin, label: 'Studio', value: 'Khulna Division, Khulna, Bangladesh', href: 'https://maps.google.com/?q=Khulna,Bangladesh' },
-  { icon: Globe, label: 'Website', value: 'laxpixel.com', href: 'https://laxpixel.com' },
+  { icon: Globe, label: 'Website', value: 'lax-pixel.live', href: 'https://lax-pixel.live' },
 ]
 
 export function CTA() {
