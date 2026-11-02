@@ -9,20 +9,22 @@ import { Process } from '@/components/portfolio/Process'
 import { Achievements } from '@/components/portfolio/Achievements'
 import { CTA } from '@/components/portfolio/CTA'
 import { Footer } from '@/components/portfolio/Footer'
-import { PortfolioShell } from '@/components/portfolio/PortfolioShell'
+import { Preloader } from '@/components/portfolio/Preloader'
 
 export default function Home() {
   return (
-    <PortfolioShell>
-      {/* Fixed full-viewport canvas playing the 360-frame reel.
-          Sits at z-index 0 with a darkening overlay so the foreground
-          editorial content remains readable. */}
+    <>
+      {/* Editorial Preloader with split KISHOR and expanding aperture */}
+      <Preloader />
+
+      {/* Fixed full-viewport canvas playing the 360-frame reel */}
       <ScrollFrameCanvas />
 
-      {/* Foreground content. z-index 10 ensures it sits above the
-          canvas + its overlay. */}
+      {/* Fixed Header — sits at z-50 above canvas and foreground */}
+      <Header />
+
+      {/* Foreground content. z-10 ensures it sits above canvas */}
       <div className="relative z-10">
-        <Header />
         <main>
           <Hero />
           <Marquee />
@@ -35,6 +37,6 @@ export default function Home() {
         </main>
         <Footer />
       </div>
-    </PortfolioShell>
+    </>
   )
 }
