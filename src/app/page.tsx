@@ -9,10 +9,11 @@ import { Process } from '@/components/portfolio/Process'
 import { Achievements } from '@/components/portfolio/Achievements'
 import { CTA } from '@/components/portfolio/CTA'
 import { Footer } from '@/components/portfolio/Footer'
+import { PortfolioShell } from '@/components/portfolio/PortfolioShell'
 
 export default function Home() {
   return (
-    <>
+    <PortfolioShell>
       {/* Fixed full-viewport canvas playing the 360-frame reel.
           Sits at z-index 0 with a darkening overlay so the foreground
           editorial content remains readable. */}
@@ -34,6 +35,6 @@ export default function Home() {
         </main>
         <Footer />
       </div>
-    </>
+    </PortfolioShell>
   )
 }
