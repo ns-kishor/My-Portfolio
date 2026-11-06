@@ -99,9 +99,12 @@ function ProjectCard({
       <div className="relative aspect-[16/9] overflow-hidden">
         <img
           src={project.thumbnail}
-          alt={project.title}
+          alt={`${project.title} — UI/UX Case Study by NS Kishor (Kishor Biswas)`}
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-105"
           loading="lazy"
+          decoding="async"
+          width={1280}
+          height={720}
         />
         {/* Color wash */}
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />

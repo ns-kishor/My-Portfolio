@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
+import { PERSON_SCHEMA, WEBSITE_SCHEMA, PORTFOLIO_WORKS_SCHEMA } from "@/lib/seo-schema";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -17,69 +18,90 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Kishor Biswas | UI/UX Designer, Web Designer & Digital Creative",
+  metadataBase: new URL("https://ns-kishor.me"),
+  title: {
+    default: "NS Kishor (Kishor Biswas) | UI/UX Designer & Creative Professional",
+    template: "%s | NS Kishor (Kishor Biswas)",
+  },
   description:
-    "Explore Kishor Biswas's portfolio featuring UI/UX design, web design, graphic design, digital marketing, and business strategy. Discover creative projects and digital solutions.",
+    "Meet Kishor Biswas (কিশোর বিশ্বাস), also known as NS Kishor, a UI/UX Designer, Frontend Developer, and CDO & Co-Founder of Etarnity Global Innovation (EGI) from Bangladesh. Explore his professional portfolio, projects, design expertise, and creative journey.",
   keywords: [
-    "digital designer",
-    "portfolio",
-    "UI/UX",
-    "brand systems",
-    "interaction design",
-    "UI/UX Designer",
-    "UI UX Designer",
-    "UI UX Designer Portfolio",
-    "UI UX Designer Bangladesh",
-    "Freelance UI UX Designer",
-    "User Interface Designer",
-    "User Experience Designer",
-    "Product Designer",
-    "Digital Product Designer",
-    "Mobile App UI UX Designer",
-    "Website UI UX Designer",
-    "SaaS UI UX Designer",
-    "Dashboard UI UX Designer",
-    "Figma UI UX Designer",
-    "Figma Product Designer",
-    "Design System Designer",
-    "UX Researcher",
-    "User Experience Design",
+    "NS Kishor",
+    "ns kishor",
+    "Kishor Biswas",
+    "kishor biswas",
+    "কিশোর বিশ্বাস",
+    "NS Kishor Portfolio",
+    "Kishor Biswas Portfolio",
+    "NS Kishor UI UX Designer",
+    "UI/UX Designer Bangladesh",
+    "UI/UX Designer in Bangladesh",
+    "Professional UI/UX Designer",
     "Web Designer Bangladesh",
-    "Website Designer Bangladesh",
-    "Freelance Web Designer",
-    "Web Design Portfolio",
-    "Website Design Portfolio",
-    "Professional Web Designer",
-    "Responsive Web Designer",
-    "UI UX Web Designer",
-    "Website UI Designer",
-    "Landing Page Designer",
-    "Ecommerce Website Designer",
-    "SaaS Website Designer",
-    "Web Design and Development",
-    "Website Design Services",
-    "Graphic Designer Bangladesh",
-    "Graphic Design Portfolio",
-    "Freelance Graphic Designer",
-    "Visual Designer",
-    "Digital Designer",
-    "Brand Identity Designer",
-    "Logo Designer Bangladesh",
-    "Social Media Designer",
-    "Creative Designer Portfolio",
-    "Motion Graphics Designer",
-    "Digital Brand Designer",
-    "Visual Communication Designer",
+    "Product Designer Bangladesh",
+    "Creative Professional Bangladesh",
+    "Digital Product Designer",
+    "Frontend Developer Bangladesh",
+    "UI/UX Designer Khulna",
+    "Figma UI UX Designer",
+    "Design System Designer",
+    "Etarnity Global Innovation",
   ],
-  authors: [{ name: "Kishor Biswas" }],
-  icons: {
-    icon: "/kishor-logo.png",
+  authors: [{ name: "Kishor Biswas (NS Kishor)", url: "https://ns-kishor.me" }],
+  creator: "NS Kishor (Kishor Biswas)",
+  publisher: "NS Kishor",
+  alternates: {
+    canonical: "/",
+    languages: {
+      "en-US": "/",
+      "bn-BD": "/",
+    },
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
   openGraph: {
-    title: "Kishor Biswas — UI/UX Designer",
-    description:
-      "Explore Kishor Biswas's portfolio featuring UI/UX design",
     type: "website",
+    locale: "en_US",
+    alternateLocale: ["bn_BD"],
+    url: "https://ns-kishor.me",
+    siteName: "NS Kishor — Kishor Biswas",
+    title: "NS Kishor (Kishor Biswas) | UI/UX Designer & Creative Professional",
+    description:
+      "Official portfolio of NS Kishor (Kishor Biswas / কিশোর বিশ্বাস) — UI/UX Designer, Frontend Developer, and CDO & Co-Founder of Etarnity Global Innovation from Khulna, Bangladesh.",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "NS Kishor (Kishor Biswas) — UI/UX Designer & Creative Professional Portfolio",
+        type: "image/png",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@Kishor_Biswas19",
+    creator: "@Kishor_Biswas19",
+    title: "NS Kishor (Kishor Biswas) | UI/UX Designer & Creative Professional",
+    description:
+      "Official portfolio of NS Kishor (Kishor Biswas / কিশোর বিশ্বাস) — UI/UX Designer & Frontend Developer from Khulna, Bangladesh.",
+    images: ["/og-image.png"],
+  },
+  icons: {
+    icon: [
+      { url: "/kishor-logo.png", sizes: "32x32", type: "image/png" },
+      { url: "/kishor-biswas-logo.png", sizes: "500x500", type: "image/png" },
+    ],
+    apple: "/kishor-biswas-logo.png",
   },
 };
 
@@ -105,6 +127,26 @@ export default function RootLayout({
 
               gtag('config', 'G-D0QQEX37VB');
             `,
+          }}
+        />
+
+        {/* Structured Data: Schema.org Person, WebSite & Portfolio Works */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(PERSON_SCHEMA),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(WEBSITE_SCHEMA),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(PORTFOLIO_WORKS_SCHEMA),
           }}
         />
       </head>

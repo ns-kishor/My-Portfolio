@@ -5,11 +5,11 @@ import Image from 'next/image'
 import { ArrowUpRight } from './icons'
 
 const NAV_ITEMS = [
-  { label: 'Work', href: '#work' },
-  { label: 'Capabilities', href: '#capabilities' },
-  { label: 'About', href: '#about' },
-  { label: 'Awards', href: '#achievements' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Work', href: '/#work' },
+  { label: 'Capabilities', href: '/#capabilities' },
+  { label: 'About', href: '/about' },
+  { label: 'Awards', href: '/#achievements' },
+  { label: 'Contact', href: '/#contact' },
 ]
 
 export function Header() {
@@ -34,13 +34,13 @@ export function Header() {
       <div className="mx-auto max-w-[1400px] px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
         {/* Logo */}
         <a
-          href="#top"
+          href="/#top"
           className="flex items-center gap-3 group"
-          aria-label="Kishor Biswas — home"
+          aria-label="NS Kishor (Kishor Biswas) — home"
         >
           <Image
             src="/kishor-biswas-logo.png"
-            alt="Kishor Biswas logo"
+            alt="NS Kishor (Kishor Biswas) official logo"
             width={38}
             height={38}
             priority
@@ -48,7 +48,7 @@ export function Header() {
           />
           <div className="flex flex-col">
             <span className="text-[12px] font-medium tracking-tight text-white group-hover:text-white transition-colors">
-              Kishor Biswas
+              NS Kishor
             </span>
             <span className="text-[10px] tracking-label uppercase text-white/40 hidden sm:block">
               UI/UX &amp; Frontend

@@ -51,8 +51,8 @@ export function Hero() {
           <Reveal>
             <div className="flex items-center gap-3 mb-8 md:mb-10">
               <span className="h-px w-10 bg-white/30" />
-              <span className="text-[10px] md:text-[11px] tracking-label uppercase text-white/55">
-                Digital Experiences That Inspire
+              <span className="text-[10px] md:text-[11px] tracking-label uppercase text-white/70">
+                NS Kishor (কিশোর বিশ্বাস) · Official Portfolio
               </span>
             </div>
           </Reveal>
@@ -60,6 +60,7 @@ export function Hero() {
           {/* Headline */}
           <Reveal delay={80}>
             <h1 className="font-serif text-white tracking-display leading-[0.95]">
+              <span className="sr-only">NS Kishor (Kishor Biswas) — </span>
               <span className="block text-[clamp(2.5rem,8vw,7rem)] font-light italic">
                 UI/UX Designer
               </span>
@@ -72,8 +73,8 @@ export function Hero() {
           {/* Sub + CTAs */}
           <Reveal delay={180}>
             <div className="mt-8 md:mt-10 max-w-2xl">
-              <p className="text-white/70 text-[15px] md:text-base leading-relaxed">
-                I&apos;m <span className="text-white font-medium">Kishor Biswas</span> — a multidisciplinary Product Designer &amp; Frontend Developer crafting clean, modern interfaces, design systems, and responsive web experiences using <span className="text-white/90">React, Next.js, and Tailwind CSS</span>.
+              <p className="text-white/75 text-[15px] md:text-base leading-relaxed">
+                I&apos;m <span className="text-white font-medium">Kishor Biswas</span> (known professionally as <span className="text-white font-medium">NS Kishor</span> / <span className="text-white font-medium">কিশোর বিশ্বাস</span>) — a UI/UX Designer, Frontend Developer, and CDO &amp; Co-Founder of Etarnity Global Innovation based in Khulna, Bangladesh. I craft clean design systems, modern user interfaces, and high-performance web experiences using <span className="text-white/90">Figma, React, Next.js, and Tailwind CSS</span>.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -90,6 +91,12 @@ export function Hero() {
                 >
                   Certifications &amp; Awards
                   <ArrowUpRight size={14} />
+                </a>
+                <a
+                  href="/about"
+                  className="inline-flex items-center gap-2 text-white/60 hover:text-white text-[11px] font-medium tracking-label-sm uppercase pl-4 pr-4 py-3.5 rounded-full hover:bg-white/[0.04] transition-all duration-300"
+                >
+                  About Biography →
                 </a>
               </div>
             </div>

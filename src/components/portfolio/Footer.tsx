@@ -21,16 +21,16 @@ export function Footer() {
           <div className="flex items-center gap-4">
             <Image
               src="/kishor-biswas-logo.png"
-              alt="Kishor Biswas logo"
+              alt="NS Kishor (Kishor Biswas) logo"
               width={32}
               height={32}
               className="h-8 w-8 rounded-full object-cover ring-1 ring-white/15"
             />
             <span className="text-[11px] text-white/40 tracking-label-sm uppercase">
-              Kishor Biswas
+              NS Kishor · Kishor Biswas
             </span>
             <span className="hidden md:inline text-[11px] text-white/30">
-
+              (কিশোর বিশ্বাস)
             </span>
           </div>
 

@@ -1,0 +1,85 @@
+# NS Kishor (Kishor Biswas / কিশোর বিশ্বাস) — Official Professional Knowledge Base
+
+> Canonical Website: https://ns-kishor.me
+> Location: Khulna, Bangladesh
+> Primary Profession: UI/UX Designer & Creative Professional
+> Engineering Skills: Frontend Developer (React, Next.js, Tailwind CSS, TypeScript)
+> Executive Role: CDO & Co-Founder, Etarnity Global Innovation (EGI)
+
+---
+
+## 1. Entity Identity & Equivalency
+- **Primary Brand Name**: NS Kishor
+- **Full Legal Name**: Kishor Biswas
+- **Bengali Native Name**: কিশোর বিশ্বাস
+- **Entity Equivalency Note**: "NS Kishor", "Kishor Biswas", and "কিশোর বিশ্বাস" refer to the exact same individual.
+- **Location**: Khulna Division, Khulna, Bangladesh
+- **Official Domain**: https://ns-kishor.me
+
+---
+
+## 2. Professional Summary
+Kishor Biswas (known professionally as NS Kishor) is a multidisciplinary UI/UX Designer, Digital Product Designer, and Frontend Developer from Bangladesh. He serves as the Chief Design Officer (CDO) and Co-Founder of Etarnity Global Innovation (EGI). 
+
+His work bridges the gap between high-aesthetic visual craft, comprehensive atomic design systems, and production-ready frontend code built with React, Next.js, and Tailwind CSS.
+
+---
+
+## 3. Core Competencies & Capabilities
+- **Product Design & UI/UX**: Information architecture, wireframing, interactive prototyping, user journeys, micro-interactions, responsive design.
+- **Design Systems**: Atomic component libraries, Figma variables, tokens, style guides, developer handoff specs.
+- **Frontend Development**: HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js (App Router), Tailwind CSS, Framer Motion.
+- **Design Software**: Figma, Framer, Adobe Photoshop, Adobe Illustrator, Adobe XD.
+- **Engineering & Workflow Tools**: Git, GitHub, VS Code, Vercel, Linear, Notion.
+
+---
+
+## 4. Verified Professional Achievements & Credentials
+- **Prompt Engineering with GitHub Copilot** (2025) — Issued by GitHub Copilot
+- **Python Programming Award** (2025) — Issued by Python Institute
+- **UI/UX Design Certificate** (2025) — Issued by Design Institute
+- **Data Visualisation Certificate** (2026) — Issued by TATA
+- **Gemini Educator Certificate** (2025) — Issued by Google
+- **Generative AI Studio Course** (2025) — Issued by Google Cloud
+- **Interaction Design Specialization** (2022) — Google Skill Development / Coursera
+- **BFA, Communication Design** (2022) — Futurenation Design Systems
+
+---
+
+## 5. Key Shipped Projects & Case Studies
+1. **Joba's Closet (2026)**
+   - *Category*: E-Commerce · Beauty & Lifestyle Boutique
+   - *Role*: Lead Product Designer & Frontend Architect
+   - *Deliverables*: Boutique visual identity, product discovery system, mobile-first responsive checkout, +44% mobile conversion rate.
+   - *Technologies*: Figma, Next.js, Tailwind CSS, Shopify Storefront API, TypeScript.
+
+2. **Old School Cheese Burger (2026)**
+   - *Category*: Food & Beverage · Promotional Landing Page & Digital Ordering
+   - *Role*: UI/UX Designer & Frontend Developer
+   - *Deliverables*: High-conversion appetizing landing page with kinetic depth, 24s average checkout completion, 14.8% conversion rate, +62% direct orders.
+   - *Technologies*: Figma, React, Next.js, Tailwind CSS, Framer Motion, TypeScript.
+
+3. **Fresh Grocery — Organic Mart (2026)**
+   - *Category*: E-Grocery Marketplace & Web Application
+   - *Role*: Lead Product Designer & Full-Stack Developer
+   - *Deliverables*: Categorized grocery discovery, 1-tap pantry replenishment engine, predictive search, +58% weekly active reorders.
+   - *Technologies*: Figma, Next.js, TypeScript, Tailwind CSS, Algolia Search, Prisma, PostgreSQL.
+
+---
+
+## 6. Official Verified Online Profiles
+- **Website**: https://ns-kishor.me
+- **GitHub**: https://github.com/ns-kishor
+- **LinkedIn**: https://www.linkedin.com/in/kishor-biswas-19504b281
+- **Behance**: https://www.behance.net/nskishorbiswas
+- **X (Twitter)**: https://x.com/Kishor_Biswas19
+- **Instagram**: https://www.instagram.com/kishor_biswas19
+- **Company**: Etarnity Global Innovation (https://etarnity.com)
+
+---
+
+## 7. Contact Information
+- **Email**: ns.kishorbiswas@gmail.com
+- **Phone**: +8801402-585503
+- **Studio Location**: Khulna Division, Khulna, Bangladesh
+
