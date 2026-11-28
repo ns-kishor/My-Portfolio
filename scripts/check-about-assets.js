@@ -24,3 +24,4 @@ console.log('Missing assets count:', missing.length);
 if (missing.length > 0) {
   console.log('Missing files:', missing);
 }
+

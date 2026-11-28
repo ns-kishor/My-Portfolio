@@ -190,3 +190,17 @@ export const Dribbble = ({ size = 16, ...rest }: IconProps) => (
     <path d="M8.5 2.65C10.85 7.6 14.4 12.5 20.9 16.65" />
   </svg>
 )
+
+export const GraduationCap = ({ size = 20, ...rest }: IconProps) => (
+  <svg {...base(size)} {...rest}>
+    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+  </svg>
+)
+
+export const BookOpen = ({ size = 20, ...rest }: IconProps) => (
+  <svg {...base(size)} {...rest}>
+    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+  </svg>
+)
