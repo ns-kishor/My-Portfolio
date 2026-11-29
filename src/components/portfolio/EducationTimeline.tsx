@@ -1,0 +1,259 @@
+'use client'
+
+import { useRef } from 'react'
+import { motion, useScroll, useSpring } from 'framer-motion'
+import { Award, Calendar, GraduationCap, Sparkle } from './icons'
+
+export interface EducationItem {
+  id: string
+  title: string
+  organization: string
+  period: string
+  status: string
+  description: string
+  side: 'left' | 'right'
+  category: string
+  highlight?: boolean
+}
+
+export const EDUCATION_ITEMS: EducationItem[] = [
+  {
+    id: 'edu-1',
+    title: 'Business Development Manager',
+    organization: 'InnovateTech Solutions',
+    period: '2022 - Present',
+    status: 'Present',
+    description:
+      'Led a team of 5 to develop and implement growth strategies, resulting in a 60% increase in annual revenue.',
+    side: 'left',
+    category: 'Leadership & Strategy',
+  },
+  {
+    id: 'edu-2',
+    title: 'Marketing Strategist',
+    organization: 'Global Brand Agency',
+    period: '2022 - 2024',
+    status: 'Completed',
+    description:
+      'Developed comprehensive marketing campaigns for Fortune 500 clients, increasing brand engagement by 40%.',
+    side: 'right',
+    category: 'Brand & Growth',
+  },
+  {
+    id: 'edu-3',
+    title: 'Certified in Business Administration',
+    organization: 'Bangladesh BM Collage',
+    period: '2023 - 2025',
+    status: 'Graduated with Honors',
+    description:
+      'Graduated with honors. Focused on entrepreneurship and innovation management.',
+    side: 'left',
+    category: 'Business Administration',
+  },
+  {
+    id: 'edu-4',
+    title: 'Software Engineer (UI/UX Design Expert)',
+    organization: 'Khulna Polytechnic Institute',
+    period: '2025 - 2029 (Running Now)',
+    status: 'Running Now',
+    description:
+      'Taking a high level experience on Computer Science and Technology.',
+    side: 'right',
+    category: 'Computer Science & Tech',
+    highlight: true,
+  },
+]
+
+export function EducationTimeline() {
+  const containerRef = useRef<HTMLDivElement>(null)
+
+  // Scroll-linked progress for central glowing timeline spine
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ['start 80%', 'end 70%'],
+  })
+
+  const scaleY = useSpring(scrollYProgress, {
+    stiffness: 80,
+    damping: 24,
+    restDelta: 0.001,
+  })
+
+  return (
+    <div ref={containerRef} className="relative w-full mt-24 md:mt-32 pt-16 border-t border-white/[0.08]">
+      {/* Section Header */}
+      <div className="flex flex-col items-center text-center mb-16 md:mb-24">
+        <motion.div
+          initial={{ opacity: 0, y: 15 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.6 }}
+          transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+          className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-400/20 bg-emerald-400/10 text-[10px] font-medium tracking-label uppercase text-emerald-400 mb-4"
+        >
+          <GraduationCap size={14} className="text-emerald-400" />
+          Academic &amp; Professional Journey
+        </motion.div>
+
+        <motion.h3
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.6 }}
+          transition={{ duration: 0.6, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+          className="font-serif text-3xl sm:text-4xl md:text-5xl font-medium tracking-display text-white"
+        >
+          Education <span className="italic font-light text-white/70">Qualification</span>
+          <span className="text-emerald-400">.</span>
+        </motion.h3>
+
+        <motion.p
+          initial={{ opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.6 }}
+          transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+          className="mt-3.5 text-[13px] md:text-[14px] text-white/55 max-w-xl leading-relaxed"
+        >
+          An evolving timeline of specialized engineering degrees, academic credentials, and strategic professional leadership.
+        </motion.p>
+      </div>
+
+      {/* Timeline Tree */}
+      <div className="relative max-w-[1100px] mx-auto px-4 sm:px-6">
+        {/* Background base guide line */}
+        <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-4 bottom-4 w-[2px] bg-white/[0.08] pointer-events-none" />
+
+        {/* Dynamic Glowing Progress Line */}
+        <motion.div
+          style={{ scaleY }}
+          className="origin-top absolute left-6 md:left-1/2 -translate-x-1/2 top-4 bottom-4 w-[2px] bg-gradient-to-b from-emerald-400 via-teal-300 to-emerald-500 shadow-[0_0_14px_rgba(52,211,153,0.8)] z-10 pointer-events-none"
+        />
+
+        {/* Timeline Items */}
+        <div className="space-y-12 md:space-y-16">
+          {EDUCATION_ITEMS.map((item, index) => {
+            const isLeft = item.side === 'left'
+
+            return (
+              <div
+                key={item.id}
+                className="relative flex flex-col md:flex-row items-center w-full"
+              >
+                {/* Central Timeline Node (Bullet) */}
+                <div className="absolute left-6 md:left-1/2 -translate-x-1/2 top-8 md:top-1/2 md:-translate-y-1/2 z-20">
+                  <motion.div
+                    initial={{ scale: 0, opacity: 0 }}
+                    whileInView={{ scale: 1, opacity: 1 }}
+                    viewport={{ once: true, amount: 0.5 }}
+                    transition={{
+                      duration: 0.5,
+                      delay: 0.15 * index,
+                      type: 'spring',
+                      stiffness: 260,
+                      damping: 20,
+                    }}
+                    className={`relative w-5 h-5 rounded-full bg-[#0a0a0c] border-2 ${
+                      item.highlight
+                        ? 'border-emerald-400 shadow-[0_0_16px_rgba(52,211,153,0.8)]'
+                        : 'border-white/40 group-hover:border-emerald-400 shadow-[0_0_10px_rgba(255,255,255,0.2)]'
+                    } flex items-center justify-center transition-all duration-500`}
+                  >
+                    <div
+                      className={`w-2 h-2 rounded-full ${
+                        item.highlight ? 'bg-emerald-400' : 'bg-white/80'
+                      }`}
+                    />
+                    {item.highlight && (
+                      <span className="absolute -inset-1.5 rounded-full bg-emerald-400/30 animate-ping pointer-events-none" />
+                    )}
+                  </motion.div>
+                </div>
+
+                {/* Card Container */}
+                <div
+                  className={`w-full pl-14 md:pl-0 flex ${
+                    isLeft ? 'md:justify-start' : 'md:justify-end'
+                  }`}
+                >
+                  <motion.div
+                    initial={{
+                      opacity: 0,
+                      x: isLeft ? -45 : 45,
+                      y: 20,
+                    }}
+                    whileInView={{
+                      opacity: 1,
+                      x: 0,
+                      y: 0,
+                    }}
+                    viewport={{ once: true, amount: 0.25 }}
+                    transition={{
+                      duration: 0.7,
+                      delay: 0.1 * index,
+                      ease: [0.16, 1, 0.3, 1],
+                    }}
+                    whileHover={{
+                      y: -4,
+                      transition: { duration: 0.3, ease: 'easeOut' },
+                    }}
+                    className={`relative w-full md:w-[calc(50%-40px)] group`}
+                  >
+                    {/* Speech Bubble Arrow Notch — Desktop (Points inward to center line) */}
+                    {isLeft ? (
+                      <div className="hidden md:block absolute top-1/2 -translate-y-1/2 -right-[9px] w-4 h-4 bg-[#0e0e12] border-t border-r border-white/10 group-hover:border-emerald-400/40 rotate-45 transition-colors duration-500 z-10 pointer-events-none" />
+                    ) : (
+                      <div className="hidden md:block absolute top-1/2 -translate-y-1/2 -left-[9px] w-4 h-4 bg-[#0e0e12] border-b border-l border-white/10 group-hover:border-emerald-400/40 rotate-45 transition-colors duration-500 z-10 pointer-events-none" />
+                    )}
+
+                    {/* Speech Bubble Arrow Notch — Mobile (Always points left to timeline) */}
+                    <div className="md:hidden absolute top-8 -left-[7px] w-3.5 h-3.5 bg-[#0e0e12] border-b border-l border-white/10 group-hover:border-emerald-400/40 rotate-45 transition-colors duration-500 z-10 pointer-events-none" />
+
+                    {/* Card Surface */}
+                    <div className="relative p-6 sm:p-7 md:p-8 rounded-2xl bg-[#0e0e12]/95 backdrop-blur-md border border-white/10 group-hover:border-emerald-400/40 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.6)] group-hover:shadow-[0_15px_40px_-10px_rgba(52,211,153,0.14)] transition-all duration-500 overflow-hidden">
+                      {/* Subtle ambient light gradient flare */}
+                      <div className="absolute top-0 right-0 w-36 h-36 bg-emerald-500/[0.04] rounded-full blur-2xl group-hover:bg-emerald-500/[0.09] transition-all duration-700 pointer-events-none" />
+
+                      {/* Header: Title & Badges */}
+                      <div className="relative z-10">
+                        <div className="flex items-center justify-between gap-3 mb-3 flex-wrap">
+                          <span className="inline-flex items-center gap-1.5 text-[10px] tracking-label uppercase text-emerald-400 bg-emerald-400/10 border border-emerald-400/20 px-2.5 py-0.5 rounded-full font-medium">
+                            <Sparkle size={11} className="text-emerald-400" />
+                            {item.category}
+                          </span>
+                          <span className="inline-flex items-center gap-1.5 text-[10px] tracking-label-sm uppercase text-white/50 bg-white/[0.04] border border-white/[0.08] px-2.5 py-0.5 rounded-full">
+                            <Award size={11} className="text-white/40" />
+                            {item.status}
+                          </span>
+                        </div>
+
+                        {/* Title */}
+                        <h4 className="text-[17px] sm:text-[18px] md:text-[19px] font-semibold tracking-tight text-white group-hover:text-emerald-300 transition-colors leading-snug">
+                          {item.title}
+                        </h4>
+
+                        {/* Subtitle / Organization & Year */}
+                        <div className="flex items-center gap-2 text-[13px] md:text-[13.5px] text-white/75 font-medium mt-1.5 flex-wrap">
+                          <span className="text-white/90 font-medium">
+                            {item.organization}
+                          </span>
+                          <span className="text-white/30">•</span>
+                          <span className="inline-flex items-center gap-1.5 text-emerald-400 font-mono text-[12px] tabular-nums">
+                            <Calendar size={13} className="text-emerald-400/80" />
+                            {item.period}
+                          </span>
+                        </div>
+
+                        {/* Description */}
+                        <p className="mt-3.5 text-[13px] md:text-[13.5px] leading-relaxed text-white/60 font-light">
+                          {item.description}
+                        </p>
+                      </div>
+                    </div>
+                  </motion.div>
+                </div>
+              </div>
+            )
+          })}
+        </div>
+      </div>
+    </div>
+  )
+}

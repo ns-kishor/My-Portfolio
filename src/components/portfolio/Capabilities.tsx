@@ -4,13 +4,13 @@ import {
   Code,
   Cube,
   Cursor,
-  GraduationCap,
   Layers,
   Monitor,
   PenNib,
   Sparkle,
 } from './icons'
 import { Reveal } from './Reveal'
+import { EducationTimeline } from './EducationTimeline'
 
 const CAPABILITIES = [
   {
@@ -57,32 +57,6 @@ const CAPABILITIES = [
   },
 ]
 
-const EDUCATION = [
-  {
-    degree: 'BFA, Communication Design',
-    institution: 'Futurenation Design Systems',
-    timeline: '2018 — 2022',
-    level: 'Bachelor Degree',
-    description:
-      'Four-year comprehensive degree focusing on visual hierarchy, typography systems, digital media, user research, and responsive brand identity architecture.',
-  },
-  {
-    degree: 'Interaction Design Specialization',
-    institution: 'Google Skill Development · Coursera',
-    timeline: '2022 — 2023',
-    level: 'Professional Specialization',
-    description:
-      'Advanced specialization covering cognitive user experience, accessibility compliance (WCAG), interface psychology, wireframing, and interactive prototyping.',
-  },
-  {
-    degree: 'Higher Secondary Certificate (HSC) — Science',
-    institution: 'Khulna Board',
-    timeline: '2016 — 2018',
-    level: 'Higher Secondary',
-    description:
-      'Rigorous academic training in analytical thinking, mathematics, physics, and computer fundamentals, forming the logical backbone for frontend engineering.',
-  },
-]
 
 const TECH_STACK = [
   { category: 'Frontend Development', items: ['React', 'Next.js', 'JavaScript (ES6+)', 'Tailwind CSS', 'HTML5', 'CSS3', 'TypeScript'] },
@@ -177,58 +151,6 @@ export function Capabilities() {
                 </div>
               </div>
             </div>
-
-            {/* Educational Qualification (Below Core Capabilities) */}
-            <div className="mt-10">
-              <Reveal delay={100}>
-                <div className="flex items-center justify-between mb-6">
-                  <div className="flex items-center gap-2">
-                    <GraduationCap size={16} className="text-white/60" />
-                    <h3 className="text-[11px] tracking-label uppercase text-white/50">
-                      Educational Qualification
-                    </h3>
-                  </div>
-                  <span className="text-[10px] tracking-label uppercase text-emerald-400 bg-emerald-400/10 border border-emerald-400/20 px-2.5 py-1 rounded-full">
-                    Academic Background
-                  </span>
-                </div>
-              </Reveal>
-
-              {/* Table with animated border beam */}
-              <div className="animated-border-box">
-                <div className="animated-border-box-content bg-[#0d0d11]">
-                  <div className="divide-y divide-white/[0.06]">
-                    {EDUCATION.map((edu, i) => (
-                      <Reveal key={edu.degree} delay={i * 70}>
-                        <div className="p-6 sm:p-7 md:p-8 bg-[#0e0e12]/95 backdrop-blur-md hover:bg-white/[0.04] transition-colors duration-500 group">
-                          <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-3 mb-2.5">
-                            <div>
-                              <div className="flex items-center gap-2.5 flex-wrap">
-                                <h4 className="text-[15px] md:text-[16px] font-medium tracking-tight text-white group-hover:text-emerald-300 transition-colors">
-                                  {edu.degree}
-                                </h4>
-                                <span className="text-[9px] tracking-label uppercase text-white/50 bg-white/[0.05] px-2 py-0.5 rounded border border-white/10">
-                                  {edu.level}
-                                </span>
-                              </div>
-                              <div className="text-[13px] text-white/65 mt-1 font-medium">
-                                {edu.institution}
-                              </div>
-                            </div>
-                            <span className="text-[11px] tracking-label-sm uppercase text-white/40 tabular-nums shrink-0 self-start sm:self-auto bg-white/[0.02] sm:bg-transparent px-2.5 sm:px-0 py-1 sm:py-0 rounded border border-white/[0.06] sm:border-0">
-                              {edu.timeline}
-                            </span>
-                          </div>
-                          <p className="text-[13px] leading-relaxed text-white/55">
-                            {edu.description}
-                          </p>
-                        </div>
-                      </Reveal>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
 
           {/* Right — tools + certs */}
@@ -302,6 +224,9 @@ export function Capabilities() {
             </Reveal>
           </div>
         </div>
+
+        {/* Educational Qualification Section — Alternating Vertical Timeline */}
+        <EducationTimeline />
       </div>
     </section>
   )
