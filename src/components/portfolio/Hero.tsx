@@ -45,7 +45,7 @@ export function Hero() {
         </svg>
       </div>
 
-      <div className="mx-auto max-w-[1400px] w-full px-6 md:px-10 relative z-10">
+      <div className="mx-auto max-w-[1400px] w-full px-4 sm:px-6 md:px-10 relative z-10">
         <div className="max-w-4xl relative">
           {/* Eyebrow */}
           <Reveal>

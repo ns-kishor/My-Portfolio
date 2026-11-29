@@ -83,8 +83,8 @@ const CERTS = [
 
 export function Capabilities() {
   return (
-    <section id="capabilities" className="relative py-24 md:py-32">
-      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+    <section id="capabilities" className="relative py-16 sm:py-24 md:py-32">
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 md:px-10">
         {/* Section header */}
         <Reveal>
           <div className="mb-14 md:mb-20 max-w-3xl">

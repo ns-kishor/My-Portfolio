@@ -15,7 +15,7 @@ const SOCIALS = [
 export function Footer() {
   return (
     <footer className="relative border-t border-white/[0.06] bg-black/60 backdrop-blur-md">
-      <div className="mx-auto max-w-[1400px] px-6 md:px-10 py-8 md:py-10">
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 md:px-10 py-8 md:py-10">
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           {/* Left — copyright */}
           <div className="flex items-center gap-4">

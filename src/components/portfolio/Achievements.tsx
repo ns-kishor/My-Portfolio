@@ -10,8 +10,8 @@ export function Achievements() {
   const [active, setActive] = useState<Achievement | null>(null)
 
   return (
-    <section id="achievements" className="relative py-24 md:py-32">
-      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+    <section id="achievements" className="relative py-16 sm:py-24 md:py-32">
+      <div className="mx-auto max-w-[1400px] px-4 sm:px-6 md:px-10">
         {/* Header */}
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-12 md:mb-16">

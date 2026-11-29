@@ -7,6 +7,7 @@ import { ArrowUpRight } from './icons'
 const NAV_ITEMS = [
   { label: 'Work', href: '/#work' },
   { label: 'Capabilities', href: '/#capabilities' },
+  { label: 'Education', href: '/#education' },
   { label: 'About', href: '/about' },
   { label: 'Awards', href: '/#achievements' },
   { label: 'Contact', href: '/#contact' },
@@ -22,6 +23,17 @@ export function Header() {
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
+
+  useEffect(() => {
+    if (open) {
+      document.body.style.overflow = 'hidden'
+    } else {
+      document.body.style.overflow = ''
+    }
+    return () => {
+      document.body.style.overflow = ''
+    }
+  }, [open])
 
   return (
     <header
