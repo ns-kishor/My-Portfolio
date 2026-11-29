@@ -2,7 +2,13 @@
 
 import { useRef } from 'react'
 import { motion, useScroll, useSpring } from 'framer-motion'
-import { Award, Calendar, GraduationCap, Sparkle } from './icons'
+import {
+  ArrowUpRight,
+  Award,
+  Calendar,
+  GraduationCap,
+  Sparkle,
+} from './icons'
 
 export interface EducationItem {
   id: string
@@ -13,54 +19,76 @@ export interface EducationItem {
   description: string
   side: 'left' | 'right'
   category: string
+  certificateUrl?: string
+  certificateLabel?: string
   highlight?: boolean
 }
 
 export const EDUCATION_ITEMS: EducationItem[] = [
   {
     id: 'edu-1',
-    title: 'Business Development Manager',
-    organization: 'InnovateTech Solutions',
-    period: '2022 - Present',
-    status: 'Present',
+    title: 'UI/UX Design',
+    organization: 'FutureNation',
+    period: '2025 — 2026',
+    status: 'Certified',
     description:
-      'Led a team of 5 to develop and implement growth strategies, resulting in a 60% increase in annual revenue.',
+      'Completed an intensive industry-standard curriculum focusing on user-centered interface architecture, design systems, and heuristic evaluation in Figma. Mastered end-to-end UX wireframing, high-fidelity prototyping, and WCAG-compliant design principles.',
     side: 'left',
-    category: 'Leadership & Strategy',
+    category: 'UI/UX & Product Design',
+    certificateUrl: '/certificates/ui-ux-design-certificate.pdf',
+    certificateLabel: 'View Certificate',
   },
   {
     id: 'edu-2',
-    title: 'Marketing Strategist',
-    organization: 'Global Brand Agency',
-    period: '2022 - 2024',
+    title: 'Business Logic & Fundamentals',
+    organization: 'Arpara-Kursheil High School',
+    period: '2023 — 2025',
     status: 'Completed',
     description:
-      'Developed comprehensive marketing campaigns for Fortune 500 clients, increasing brand engagement by 40%.',
+      'Built a rigorous secondary education foundation in mathematical modeling, commercial principles, and analytical logic. Cultivated disciplined problem-solving methodologies that directly inform technical design architectures.',
     side: 'right',
-    category: 'Brand & Growth',
+    category: 'Secondary & Business Logic',
+    certificateUrl: '/certificates/ssc-marksheet.pdf',
+    certificateLabel: 'View Certificate',
   },
   {
     id: 'edu-3',
-    title: 'Certified in Business Administration',
-    organization: 'Bangladesh BM Collage',
-    period: '2023 - 2025',
-    status: 'Graduated with Honors',
+    title: 'Data Analysis with Excel',
+    organization: 'FutureNation',
+    period: '2025',
+    status: 'Certified',
     description:
-      'Graduated with honors. Focused on entrepreneurship and innovation management.',
+      'Mastered advanced spreadsheet engineering, pivot modeling, statistical formulas, and automated workbook workflows. Transformed complex datasets into actionable visualization dashboards to drive informed business decisions.',
     side: 'left',
-    category: 'Business Administration',
+    category: 'Data Science & Analytics',
+    certificateUrl: '/certificates/data-analysis-with-excel-certificate.pdf',
+    certificateLabel: 'View Certificate',
   },
   {
     id: 'edu-4',
-    title: 'Software Engineer (UI/UX Design Expert)',
+    title: 'Software Engineering',
     organization: 'Khulna Polytechnic Institute',
-    period: '2025 - 2029 (Running Now)',
-    status: 'Running Now',
+    period: '2025 — 2029 (Studying)',
+    status: 'Studying (Running Now)',
     description:
-      'Taking a high level experience on Computer Science and Technology.',
+      'Currently pursuing a four-year engineering diploma encompassing computer science foundations, algorithm design, and system architecture. Engaging in hands-on technical training spanning database engineering, web technologies, and software development lifecycles.',
     side: 'right',
     category: 'Computer Science & Tech',
+    certificateLabel: 'Coming Soon',
     highlight: true,
+  },
+  {
+    id: 'edu-5',
+    title: 'Prompt Engineering GitHub Copilot',
+    organization: 'SimpliLearn',
+    period: '2022',
+    status: 'Certified',
+    description:
+      'Specialized certification in generative AI prompting frameworks, contextual code generation, and developer workflow acceleration. Harnessing GitHub Copilot to optimize development velocity, code quality, and structured AI pair programming.',
+    side: 'left',
+    category: 'Generative AI & Productivity',
+    certificateUrl: '/certificates/prompt-engineering-github-copilot.pdf',
+    certificateLabel: 'View Certificate',
   },
 ]
 
@@ -80,7 +108,10 @@ export function EducationTimeline() {
   })
 
   return (
-    <div ref={containerRef} className="relative w-full mt-24 md:mt-32 pt-16 border-t border-white/[0.08]">
+    <div
+      ref={containerRef}
+      className="relative w-full mt-24 md:mt-32 pt-16 border-t border-white/[0.08]"
+    >
       {/* Section Header */}
       <div className="flex flex-col items-center text-center mb-16 md:mb-24">
         <motion.div
@@ -91,7 +122,7 @@ export function EducationTimeline() {
           className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-emerald-400/20 bg-emerald-400/10 text-[10px] font-medium tracking-label uppercase text-emerald-400 mb-4"
         >
           <GraduationCap size={14} className="text-emerald-400" />
-          Academic &amp; Professional Journey
+          Academic &amp; Professional Qualifications
         </motion.div>
 
         <motion.h3
@@ -112,7 +143,7 @@ export function EducationTimeline() {
           transition={{ duration: 0.6, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           className="mt-3.5 text-[13px] md:text-[14px] text-white/55 max-w-xl leading-relaxed"
         >
-          An evolving timeline of specialized engineering degrees, academic credentials, and strategic professional leadership.
+          Verified academic credentials, specialized design degrees, and certified engineering proficiencies.
         </motion.p>
       </div>
 
@@ -145,7 +176,7 @@ export function EducationTimeline() {
                     viewport={{ once: true, amount: 0.5 }}
                     transition={{
                       duration: 0.5,
-                      delay: 0.15 * index,
+                      delay: 0.12 * index,
                       type: 'spring',
                       stiffness: 260,
                       damping: 20,
@@ -187,14 +218,14 @@ export function EducationTimeline() {
                     viewport={{ once: true, amount: 0.25 }}
                     transition={{
                       duration: 0.7,
-                      delay: 0.1 * index,
+                      delay: 0.08 * index,
                       ease: [0.16, 1, 0.3, 1],
                     }}
                     whileHover={{
                       y: -4,
                       transition: { duration: 0.3, ease: 'easeOut' },
                     }}
-                    className={`relative w-full md:w-[calc(50%-40px)] group`}
+                    className="relative w-full md:w-[calc(50%-40px)] group"
                   >
                     {/* Speech Bubble Arrow Notch — Desktop (Points inward to center line) */}
                     {isLeft ? (
@@ -211,7 +242,7 @@ export function EducationTimeline() {
                       {/* Subtle ambient light gradient flare */}
                       <div className="absolute top-0 right-0 w-36 h-36 bg-emerald-500/[0.04] rounded-full blur-2xl group-hover:bg-emerald-500/[0.09] transition-all duration-700 pointer-events-none" />
 
-                      {/* Header: Title & Badges */}
+                      {/* Header: Badges */}
                       <div className="relative z-10">
                         <div className="flex items-center justify-between gap-3 mb-3 flex-wrap">
                           <span className="inline-flex items-center gap-1.5 text-[10px] tracking-label uppercase text-emerald-400 bg-emerald-400/10 border border-emerald-400/20 px-2.5 py-0.5 rounded-full font-medium">
@@ -241,10 +272,33 @@ export function EducationTimeline() {
                           </span>
                         </div>
 
-                        {/* Description */}
+                        {/* Description (2 sentences) */}
                         <p className="mt-3.5 text-[13px] md:text-[13.5px] leading-relaxed text-white/60 font-light">
                           {item.description}
                         </p>
+
+                        {/* View Certificate Button or Coming Soon Badge */}
+                        <div className="mt-5 pt-4 border-t border-white/[0.06] flex items-center justify-start">
+                          {item.certificateUrl ? (
+                            <a
+                              href={item.certificateUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-emerald-400/10 hover:bg-emerald-400/20 text-emerald-300 hover:text-emerald-200 border border-emerald-400/25 hover:border-emerald-400/50 text-[12px] font-medium tracking-wide transition-all duration-300 group/btn"
+                            >
+                              <span>View Certificate</span>
+                              <ArrowUpRight
+                                size={14}
+                                className="text-emerald-400 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform duration-200"
+                              />
+                            </a>
+                          ) : (
+                            <span className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white/[0.03] text-white/40 border border-white/[0.08] text-[11px] font-medium tracking-wide cursor-not-allowed">
+                              <span className="w-1.5 h-1.5 rounded-full bg-amber-400/70 animate-pulse" />
+                              Certificate Coming Soon
+                            </span>
+                          )}
+                        </div>
                       </div>
                     </div>
                   </motion.div>
@@ -252,6 +306,30 @@ export function EducationTimeline() {
               </div>
             )
           })}
+        </div>
+
+        {/* View My Resume Action Block */}
+        <div className="mt-20 md:mt-24 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 25 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.5 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+            className="relative inline-flex flex-col sm:flex-row items-center gap-4 p-2 sm:p-2.5 rounded-full bg-white/[0.02] border border-white/[0.08] backdrop-blur-md"
+          >
+            <div className="px-5 py-2 text-[12px] md:text-[13px] text-white/60">
+              Want to review my comprehensive work history &amp; credentials?
+            </div>
+            <a
+              href="/certificates/my-business-resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-emerald-400 text-black hover:bg-emerald-300 font-medium text-[13px] tracking-wide shadow-[0_0_25px_rgba(52,211,153,0.3)] hover:shadow-[0_0_35px_rgba(52,211,153,0.5)] transition-all duration-300 active:scale-95"
+            >
+              <span>View My Resume</span>
+              <ArrowUpRight size={15} className="text-black" />
+            </a>
+          </motion.div>
         </div>
       </div>
     </div>
