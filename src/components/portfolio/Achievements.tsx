@@ -16,15 +16,6 @@ export function Achievements() {
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-12 md:mb-16">
             <div className="max-w-3xl">
-              <div className="flex items-center gap-3 mb-5">
-                <span className="text-[10px] tracking-label uppercase text-white/40">
-                  04
-                </span>
-                <span className="h-px w-10 bg-white/20" />
-                <span className="text-[10px] tracking-label uppercase text-white/50">
-                  Achievements
-                </span>
-              </div>
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium tracking-display text-white leading-[1.05]">
                 Awards &amp;
                 <br />
@@ -41,34 +32,6 @@ export function Achievements() {
             </div>
 
             {/* Summary tally */}
-            <Reveal delay={120}>
-              <div className="flex items-end gap-8 md:gap-10 shrink-0">
-                <div>
-                  <div className="font-serif text-4xl md:text-5xl font-light tracking-display text-white tabular-nums">
-                    {ACHIEVEMENTS.length}
-                  </div>
-                  <div className="mt-2 text-[10px] tracking-label uppercase text-white/40">
-                    Total
-                  </div>
-                </div>
-                <div>
-                  <div className="font-serif text-4xl md:text-5xl font-light tracking-display text-white tabular-nums">
-                    {new Set(ACHIEVEMENTS.map((a) => a.year)).size}
-                  </div>
-                  <div className="mt-2 text-[10px] tracking-label uppercase text-white/40">
-                    Years
-                  </div>
-                </div>
-                <div>
-                  <div className="font-serif text-4xl md:text-5xl font-light tracking-display text-white tabular-nums">
-                    {new Set(ACHIEVEMENTS.map((a) => a.issuer)).size}
-                  </div>
-                  <div className="mt-2 text-[10px] tracking-label uppercase text-white/40">
-                    Issuers
-                  </div>
-                </div>
-              </div>
-            </Reveal>
           </div>
         </Reveal>
 

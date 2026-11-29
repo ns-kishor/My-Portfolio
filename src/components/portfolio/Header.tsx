@@ -62,9 +62,6 @@ export function Header() {
             <span className="text-[12px] font-medium tracking-tight text-white group-hover:text-white transition-colors">
               NS Kishor
             </span>
-            <span className="text-[10px] tracking-label uppercase text-white/40 hidden sm:block">
-              UI/UX &amp; Frontend
-            </span>
           </div>
         </a>
 

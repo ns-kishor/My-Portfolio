@@ -22,7 +22,7 @@ import {
 } from '@/components/portfolio/icons'
 
 export const metadata: Metadata = {
-  title: 'About NS Kishor (Kishor Biswas) | UI/UX Designer & Creative Professional',
+  title: 'Who is Kishor...?',
   description:
     'Full professional biography of NS Kishor (Kishor Biswas / কিশোর বিশ্বাস), UI/UX Designer, Frontend Developer, and CDO & Co-Founder of Etarnity Global Innovation based in Khulna, Bangladesh.',
   alternates: {
@@ -114,14 +114,14 @@ export default function AboutPage() {
                   className="inline-flex items-center gap-2 bg-white text-black text-[11px] font-semibold tracking-label-sm uppercase px-6 py-3.5 rounded-full hover:bg-white/90 transition-all duration-300 shadow-[0_0_25px_rgba(255,255,255,0.15)]"
                 >
                   Get In Touch
-                  <ArrowUpRight size={14} />
+              <ArrowUpRight size={14} />
                 </a>
                 <Link
                   href="/#work"
                   className="inline-flex items-center gap-2 text-white/80 hover:text-white text-[11px] font-medium tracking-label-sm uppercase px-5 py-3.5 rounded-full border border-white/15 hover:border-white/40 hover:bg-white/[0.04] transition-all duration-300"
                 >
                   Explore Shipped Work
-                  <ArrowUpRight size={14} />
+              <ArrowUpRight size={14} />
                 </Link>
               </div>
             </div>
@@ -131,15 +131,15 @@ export default function AboutPage() {
                 <div className="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-emerald-400/20 via-white/10 to-amber-500/20 blur-xl opacity-60 group-hover:opacity-100 transition duration-700 pointer-events-none" />
                 <div className="relative w-64 h-64 sm:w-72 sm:h-72 rounded-2xl overflow-hidden border border-white/15 bg-white/[0.02] p-4 flex flex-col items-center justify-center text-center">
                   <Image
-                    src="/kishor-biswas-logo.png"
+                    src="/Kishor.jpeg"
                     alt="NS Kishor (Kishor Biswas) Official Portrait"
                     width={180}
                     height={180}
                     priority
                     className="w-36 h-36 rounded-full object-cover ring-2 ring-emerald-400/40 shadow-2xl"
                   />
-                  <div className="mt-4 font-serif text-lg text-white font-medium">Kishor Biswas</div>
-                  <div className="text-[11px] tracking-label uppercase text-emerald-400 mt-0.5">NS Kishor · কিশোর বিশ্বাস</div>
+                  <div className="mt-4 font-serif text-lg text-white font-medium">Hi...! I'm</div>
+                  <div className="text-[11px] tracking-label uppercase text-emerald-400 mt-0.5">Kishor Biswas · কিশোর বিশ্বাস</div>
                   <div className="text-[10px] text-white/40 mt-1">Khulna Division, Bangladesh</div>
                 </div>
               </div>
@@ -150,13 +150,13 @@ export default function AboutPage() {
           <section className="py-14 md:py-18 border-b border-white/[0.08]" aria-labelledby="quick-facts-heading">
             <h2 id="quick-facts-heading" className="text-[11px] tracking-label uppercase text-emerald-400 mb-6 flex items-center gap-2">
               <Sparkle size={14} />
-              Identity &amp; Entity Information
+              Verified Brand &amp; Identity Reference
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="p-5 rounded-xl border border-white/[0.08] bg-white/[0.02]">
                 <div className="text-[10px] tracking-label uppercase text-white/40">Primary Brand</div>
                 <div className="text-base text-white font-medium mt-1">NS Kishor</div>
-                <div className="text-xs text-white/50 mt-1">International &amp; Professional Brand</div>
+                <div className="text-xs text-white/50 mt-1">International &amp; Professional Brand Name</div>
               </div>
               <div className="p-5 rounded-xl border border-white/[0.08] bg-white/[0.02]">
                 <div className="text-[10px] tracking-label uppercase text-white/40">Full Legal Name</div>
@@ -169,7 +169,7 @@ export default function AboutPage() {
                 <div className="text-xs text-white/50 mt-1">Native Bengali Identity</div>
               </div>
               <div className="p-5 rounded-xl border border-white/[0.08] bg-white/[0.02]">
-                <div className="text-[10px] tracking-label uppercase text-white/40">Executive Leadership</div>
+                <div className="text-[10px] tracking-label uppercase text-white/40">Executive Position</div>
                 <div className="text-base text-white font-medium mt-1">CDO &amp; Co-Founder</div>
                 <div className="text-xs text-white/50 mt-1">Etarnity Global Innovation (EGI)</div>
               </div>
@@ -179,7 +179,7 @@ export default function AboutPage() {
           {/* Professional Narrative */}
           <section className="py-14 md:py-20 border-b border-white/[0.08]">
             <div className="max-w-3xl">
-              <div className="text-[10px] tracking-label uppercase text-white/40 mb-3">01 · Background</div>
+              <div className="text-[10px] tracking-label uppercase text-white/40 mb-3">There is my Journey</div>
               <h2 className="font-serif text-3xl md:text-4xl text-white font-medium mb-6">
                 Bridging Design Elegance with Technical Rigor
               </h2>
@@ -199,7 +199,6 @@ export default function AboutPage() {
 
           {/* Design & Engineering Capabilities */}
           <section className="py-14 md:py-20 border-b border-white/[0.08]">
-            <div className="text-[10px] tracking-label uppercase text-white/40 mb-3">02 · Expertise</div>
             <h2 className="font-serif text-3xl md:text-4xl text-white font-medium mb-8">
               Capabilities &amp; Tech Stack
             </h2>
@@ -250,12 +249,10 @@ export default function AboutPage() {
           <section className="py-14 md:py-20 border-b border-white/[0.08]">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
               <div>
-                <div className="text-[10px] tracking-label uppercase text-white/40 mb-3">03 · Credentials</div>
                 <h2 className="font-serif text-3xl md:text-4xl text-white font-medium">
                   Verified Certifications &amp; Recognitions
                 </h2>
               </div>
-              <span className="text-xs text-white/40">Backed by official verifiable documents</span>
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -291,7 +288,6 @@ export default function AboutPage() {
 
           {/* Key Shipped Projects */}
           <section className="py-14 md:py-20 border-b border-white/[0.08]">
-            <div className="text-[10px] tracking-label uppercase text-white/40 mb-3">04 · Work</div>
             <h2 className="font-serif text-3xl md:text-4xl text-white font-medium mb-8">
               Selected Commercial Case Studies
             </h2>
@@ -348,12 +344,12 @@ export default function AboutPage() {
                   </div>
                   <div className="flex items-center gap-3 text-sm text-white/80">
                     <MapPin size={16} className="text-emerald-400 shrink-0" />
-                    <span>Khulna Division, Khulna, Bangladesh</span>
+                    <span>Line Bill Pabla, Dumuria-Khulna, Bangladesh</span>
                   </div>
                 </div>
 
                 <a
-                  href="https://wa.me/8801918572372"
+                  href="https://wa.me/8801992585504"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-white text-black text-xs font-semibold tracking-label-sm uppercase px-7 py-3.5 rounded-full hover:bg-white/90 transition-all duration-300 shadow-[0_0_25px_rgba(255,255,255,0.15)]"

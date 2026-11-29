@@ -8,7 +8,7 @@ const SOCIALS = [
   { icon: Twitter, label: 'Twitter', href: 'https://x.com/Kishor_Biswas19?s=20' },
   { icon: Instagram, label: 'Instagram', href: 'https://www.instagram.com/kishor_biswas19?igsh=MW9wbDk3ajJubWYzZw==' },
   { icon: Github, label: 'Github', href: 'https://github.com/ns-kishor' },
-  { icon: LinkedIn, label: 'LinkedIn', href: 'https://www.linkedin.com/in/kishor-biswas-19504b281' },
+  { icon: LinkedIn, label: 'LinkedIn', href: 'https://www.linkedin.com/in/ns-kishor/' },
   { icon: Behance, label: 'Behance', href: 'https://www.behance.net/nskishorbiswas' },
 ]
 
@@ -27,10 +27,7 @@ export function Footer() {
               className="h-8 w-8 rounded-full object-cover ring-1 ring-white/15"
             />
             <span className="text-[11px] text-white/40 tracking-label-sm uppercase">
-              NS Kishor · Kishor Biswas
-            </span>
-            <span className="hidden md:inline text-[11px] text-white/30">
-              (কিশোর বিশ্বাস)
+              NS Kishor
             </span>
           </div>
 
@@ -67,7 +64,7 @@ export function Footer() {
         {/* Bottom strip — colophon */}
         <div className="mt-8 pt-6 border-t border-white/[0.04] flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
           <div className="text-[11px] tracking-label-sm uppercase text-white/40">
-            Designed &amp; Built with care ·{' '}
+            Chief Design Officer &amp; Co-Founder Of ·{' '}
             <a
               href="https://etarnity.com"
               target="_blank"
@@ -77,12 +74,11 @@ export function Footer() {
               ETARNITY GLOBAL INNOVATION
             </a>
           </div>
-          <a
-            href="#top"
+          <h2
             className="text-[10px] tracking-label-sm uppercase text-white/40 hover:text-white transition-colors"
           >
-            Back to top ↑
-          </a>
+            KISHOR BISWAS
+          </h2>
         </div>
       </div>
     </footer>

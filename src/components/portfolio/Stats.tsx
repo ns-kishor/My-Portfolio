@@ -3,10 +3,10 @@
 import { Reveal } from './Reveal'
 
 const STATS = [
-  { number: '6+', label: 'Years Experience' },
-  { number: '40+', label: 'Projects Shipped' },
-  { number: '18', label: 'Awards Won' },
-  { number: '12', label: 'Countries Served' },
+  { number: '3+', label: 'Years Experience' },
+  { number: '20+', label: 'Projects Shipped' },
+  { number: '18+', label: 'Certifications & Awards' },
+  { number: '98%', label: 'Client Satisfaction' },
 ]
 
 export function Stats() {

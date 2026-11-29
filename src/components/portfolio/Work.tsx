@@ -16,15 +16,6 @@ export function Work() {
         <Reveal>
           <div className="flex items-end justify-between mb-12 md:mb-16">
             <div>
-              <div className="flex items-center gap-3 mb-5">
-                <span className="text-[10px] tracking-label uppercase text-white/40">
-                  01
-                </span>
-                <span className="h-px w-10 bg-white/20" />
-                <span className="text-[10px] tracking-label uppercase text-white/50">
-                  Featured Work
-                </span>
-              </div>
               <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium tracking-display text-white leading-[1.05]">
                 Selected
                 <br />
@@ -34,16 +25,6 @@ export function Work() {
                 <span className="text-white/30">.</span>
               </h2>
             </div>
-            <a
-              href="#contact"
-              className="hidden md:inline-flex items-center gap-2 text-[11px] tracking-label-sm uppercase text-white/60 hover:text-white transition-colors group"
-            >
-              Start a Project
-              <ArrowRight
-                size={14}
-                className="group-hover:translate-x-1 transition-transform"
-              />
-            </a>
           </div>
         </Reveal>
 

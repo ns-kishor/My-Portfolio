@@ -88,15 +88,6 @@ export function Capabilities() {
         {/* Section header */}
         <Reveal>
           <div className="mb-14 md:mb-20 max-w-3xl">
-            <div className="flex items-center gap-3 mb-5">
-              <span className="text-[10px] tracking-label uppercase text-white/40">
-                02
-              </span>
-              <span className="h-px w-10 bg-white/20" />
-              <span className="text-[10px] tracking-label uppercase text-white/50">
-                Capabilities
-              </span>
-            </div>
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium tracking-display text-white leading-[1.05]">
               What I bring to
               <br />

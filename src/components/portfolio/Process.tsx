@@ -107,15 +107,6 @@ export function Process() {
       <div className="mx-auto max-w-[1400px] px-4 sm:px-6 md:px-10">
         <Reveal>
           <div className="mb-14 md:mb-20 max-w-3xl">
-            <div className="flex items-center gap-3 mb-5">
-              <span className="text-[10px] tracking-label uppercase text-white/40">
-                03
-              </span>
-              <span className="h-px w-10 bg-white/20" />
-              <span className="text-[10px] tracking-label uppercase text-white/50">
-                How I Work
-              </span>
-            </div>
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl font-medium tracking-display text-white leading-[1.05]">
               A process built
               <br />

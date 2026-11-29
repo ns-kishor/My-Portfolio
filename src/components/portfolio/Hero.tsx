@@ -52,7 +52,7 @@ export function Hero() {
             <div className="flex items-center gap-3 mb-8 md:mb-10">
               <span className="h-px w-10 bg-white/30" />
               <span className="text-[10px] md:text-[11px] tracking-label uppercase text-white/70">
-                NS Kishor (কিশোর বিশ্বাস) · Official Portfolio
+                Hi. I'm Kishor And · I'm a Professional—
               </span>
             </div>
           </Reveal>
@@ -74,7 +74,7 @@ export function Hero() {
           <Reveal delay={180}>
             <div className="mt-8 md:mt-10 max-w-2xl">
               <p className="text-white/75 text-[15px] md:text-base leading-relaxed">
-                I&apos;m <span className="text-white font-medium">Kishor Biswas</span> (known professionally as <span className="text-white font-medium">NS Kishor</span> / <span className="text-white font-medium">কিশোর বিশ্বাস</span>) — a UI/UX Designer, Frontend Developer, and CDO &amp; Co-Founder of Etarnity Global Innovation based in Khulna, Bangladesh. I craft clean design systems, modern user interfaces, and high-performance web experiences using <span className="text-white/90">Figma, React, Next.js, and Tailwind CSS</span>.
+                I&apos;m <span className="text-white font-medium">Kishor Biswas</span>— a UI/UX Designer, Frontend Developer, and CDO &amp; Co-Founder of Etarnity Global Innovation based in Khulna, Bangladesh. I craft clean design systems, modern user interfaces, and high-performance web experiences using <span className="text-white/90">Figma, React, Next.js, and Tailwind CSS</span>.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -112,13 +112,12 @@ export function Hero() {
         {/* Bottom scroll cue */}
         <div className="mt-16 md:mt-24 flex items-center justify-between">
           <div className="hidden md:flex items-center gap-3 text-white/40 text-[10px] tracking-label uppercase">
-            <span>(Scroll to explore)</span>
+            
           </div>
           <a
             href="#work"
             className="group inline-flex items-center gap-2 text-white/50 hover:text-white text-[10px] tracking-label uppercase transition-colors"
           >
-            <span>Reel — 360 frames</span>
             <ArrowDown
               size={14}
               className="group-hover:translate-y-1 transition-transform duration-300"
