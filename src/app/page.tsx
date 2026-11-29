@@ -5,6 +5,7 @@ import { Marquee } from '@/components/portfolio/Marquee'
 import { Stats } from '@/components/portfolio/Stats'
 import { Work } from '@/components/portfolio/Work'
 import { Capabilities } from '@/components/portfolio/Capabilities'
+import { EducationTimeline } from '@/components/portfolio/EducationTimeline'
 import { Process } from '@/components/portfolio/Process'
 import { Achievements } from '@/components/portfolio/Achievements'
 import { CTA } from '@/components/portfolio/CTA'
@@ -31,6 +32,7 @@ export default function Home() {
           <Stats />
           <Work />
           <Capabilities />
+          <EducationTimeline />
           <Process />
           <Achievements />
           <CTA />

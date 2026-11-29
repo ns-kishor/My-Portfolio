@@ -10,7 +10,6 @@ import {
   Sparkle,
 } from './icons'
 import { Reveal } from './Reveal'
-import { EducationTimeline } from './EducationTimeline'
 
 const CAPABILITIES = [
   {
@@ -224,9 +223,6 @@ export function Capabilities() {
             </Reveal>
           </div>
         </div>
-
-        {/* Educational Qualification Section — Alternating Vertical Timeline */}
-        <EducationTimeline />
       </div>
     </section>
   )

@@ -108,11 +108,13 @@ export function EducationTimeline() {
   })
 
   return (
-    <div
+    <section
+      id="education"
       ref={containerRef}
-      className="relative w-full mt-24 md:mt-32 pt-16 border-t border-white/[0.08]"
+      className="relative py-20 md:py-28"
     >
-      {/* Section Header */}
+      <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+        {/* Section Header */}
       <div className="flex flex-col items-center text-center mb-16 md:mb-24">
         <motion.div
           initial={{ opacity: 0, y: 15 }}
@@ -333,5 +335,6 @@ export function EducationTimeline() {
         </div>
       </div>
     </div>
-  )
+  </section>
+)
 }
